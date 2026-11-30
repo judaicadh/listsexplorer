@@ -128,7 +128,7 @@ pontypool,Pontypool,,Pontypool,United Kingdom,51.7016,-3.0441,,
 chambersburg,Chambersburg,,"Chambersburg, Pennsylvania",United States,,,,
 erie,Erie,,"Erie, Pennsylvania",United States,,,,
 franklin,"Franklin, Venango",,"Franklin, Pennsylvania",United States,40.3431,-78.8819,https://www.wikidata.org/wiki/Q2053378,
-honesdale,Honesdale,,"Honesdale, Pennsylvania",United States,,,,
+honesdale,Honesdale,,"Honesdale, Pennsylvania",United States,41.5742,-75.2558,https://www.wikidata.org/wiki/Q1184934,
 huntington,"Huntington, Mont'y",,"Huntington, Pennsylvania",United States,,,,
 mercersburg-pennsylvania,Mercersburg,,"Mercersburg, Pennsylvania",United States,39.82917,-77.90194,https://www.wikidata.org/wiki/Q1186505,
 meadville,Meadville,,"Meadville, Pennsylvania",United States,,,,
@@ -140,12 +140,12 @@ yonkers,Yonkers,,"Yonkers, New York",United States,40.941388888889,-73.864444444
 bull-s-ferry,Bull's Ferry,,"Bull's Ferry, New Jersey",United States,,,,
 perth-amboy,Perth Amboy,,"Perth Amboy, New Jersey",United States,40.50861111111111,-74.26777777777778,https://www.wikidata.org/wiki/Q985592,
 frederick-maryland,Frederick,,"Frederick, Maryland",United States,,,,
-hagerstown,Hagerstown,,"Hagerstown, Maryland",United States,,,,
+hagerstown,Hagerstown,,"Hagerstown, Maryland",United States,39.642777777778,-77.72,https://www.wikidata.org/wiki/Q755559,
 clear-spring,Clear Spring,,"Clear Spring, Maryland",United States,,,,
-washington-dc,Washington City,,"Washington, D.C.",United States,,,,
+washington-dc,Washington City,,"Washington, D.C.",United States,38.895,-77.036666666667,https://www.wikidata.org/wiki/Q61,
 norfolk,Norfolk,,"Norfolk, Virginia",United States,,,,
 petersburg,Petersburg,,"Petersburg, Virginia",United States,,,,
-richmond-virginia,Richmond,,"Richmond, Virginia",United States,,,,
+richmond-virginia,Richmond,,"Richmond, Virginia",United States,37.54083333333333,-77.43666666666667,https://www.wikidata.org/wiki/Q43421,
 wheeling,Wheeling,,"Wheeling, Virginia",United States,,,,
 cheraw,Cheraw,,"Cheraw, South Carolina",United States,,,https://www.wikidata.org/wiki/Q1070214,
 georgetown-sc,Georgetown,,"Georgetown, South Carolina",United States,,,,
@@ -153,7 +153,7 @@ sumterville,Sumterville,,"Sumterville, South Carolina",United States,,,,
 columbus-georgia,Columbus,,"Columbus, Georgia",United States,,,,
 mobile,Mobile,,"Mobile, Alabama",United States,,,https://www.wikidata.org/wiki/Q79875,
 dadeville,Dadeville,,"Dadeville, Alabama",United States,,,,
-holly-spring,Holly Spring,,"Holly Spring, Mississippi",United States,,,,
+holly-spring,Holly Spring,,"Holly Spring, Mississippi",United States,34.7733,-89.4464,https://www.wikidata.org/wiki/Q2273202,
 oxford-mississippi,Oxford,,"Oxford, Mississippi",United States,,,,
 pontotoc,Pontotoc,,"Pontotoc, Mississippi",United States,,,,
 new-orleans,New Orleans,,"New Orleans, Louisiana",United States,29.9511,-90.0715,https://www.wikidata.org/wiki/Q34404,
@@ -161,7 +161,7 @@ covington,Covington,,"Covington, Louisiana",United States,,,,
 lebanon-tennessee,Lebanon,,"Lebanon, Tennessee",United States,,,,
 danville-kentucky,Danville,,"Danville, Kentucky",United States,37.645833333333336,-84.7725,https://www.wikidata.org/wiki/Q988923,
 lexington-kentucky,Lexington,,"Lexington, Kentucky",United States,,,,
-louisville,Louisville,,"Louisville, Kentucky",United States,,,,
+louisville,Louisville,,"Louisville, Kentucky",United States,38.25611111111111,-85.75138888888888,https://www.wikidata.org/wiki/Q43668,
 st-joseph,St. Joseph,,"St. Joseph, Florida",United States,,,https://www.wikidata.org/wiki/Q16900572,
 cincinnati,Cincinnati,,"Cincinnati, Ohio",United States,39.1031,-84.5120,,
 st-louis,St. Louis,,"St. Louis, Missouri",United States,38.6270,-90.1994,,
@@ -219,7 +219,7 @@ warwick-qld,Warwick,"Warwick, Q.",Warwick,Australia,-28.2152,152.0346,,Queenslan
 gulgong,Gulgong,,Gulgong,Australia,-32.3620,149.5320,https://www.wikidata.org/wiki/Q2336057,New South Wales.
 menangle,Menangle,,Menangle,Australia,-34.1260,150.7440,https://www.wikidata.org/wiki/Q6746905,New South Wales.
 liverpool-nsw,Liverpool (New South Wales),Liverpool,Liverpool,Australia,-33.9200,150.9230,,New South Wales.
-auckland,Auckland,,Auckland,New Zealand,,,,"Named in the Auckland Hebrew School report, The Australian Israelite, 25 April 1873, p. 2. Coordinates have not been established for this catalogue."
+auckland,Auckland,,Auckland,New Zealand,-36.84916666666667,174.76527777777778,https://www.wikidata.org/wiki/Q37100,"Named in the Auckland Hebrew School report, The Australian Israelite, 25 April 1873, p. 2. Coordinates have not been established for this catalogue."
 kadina,Kadina,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 grenfell,Grenfell,,,,-33.90972222222222,148.195,https://www.wikidata.org/wiki/Q5607467,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 sale,Sale,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
@@ -276,29 +276,29 @@ leipzig,Leipzig,,Leipzig,Germany,,,,"Place of the association’s commission age
 boston,Boston,,"Boston, Massachusetts",United States,42.3601,-71.0589,,Publication and organizer location. Printed town labels on entries are not inferred places of residence.
 cairo,Cairo,,Cairo,Egypt,30.0444,31.2357,,Departure place explicitly printed on P.S. Arabia roster.
 portland,Portland,,,United States,,,,"Portland, Oregon, explicitly identified in The Hebrew, 30 October 1868. No individual residence inferred."
-sacramento,Sacramento,,,United States,,,,"Sacramento, California. Location of Hebrew Social Club correspondence, 30 December 1868."
+sacramento,Sacramento,,,United States,38.58111111111111,-121.49388888888889,https://www.wikidata.org/wiki/Q18013,"Sacramento, California. Location of Hebrew Social Club correspondence, 30 December 1868."
 marysville,Marysville,,,United States,,,,"Marysville, California. Location explicitly stated in Miriam Lodge No. 56 installation report, 15 January 1869."
-camden-new-jersey,"Camden, New Jersey",,"Camden, New Jersey",United States,,,,"Explicit Camden, N.J., postal address in JDC Philadelphia directory, NY_AR2132_00481.pdf p. 5. Distinct from the existing Camden, South Carolina, record. Coordinates not supplied."
-atlantic-city-new-jersey,Atlantic City,,"Atlantic City, New Jersey",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
-chicago,Chicago,,"Chicago, Illinois",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
+camden-new-jersey,"Camden, New Jersey",,"Camden, New Jersey",United States,39.9368,-75.1066,https://www.wikidata.org/wiki/Q138367,"Explicit Camden, N.J., postal address in JDC Philadelphia directory, NY_AR2132_00481.pdf p. 5. Distinct from the existing Camden, South Carolina, record. Coordinates not supplied."
+atlantic-city-new-jersey,Atlantic City,,"Atlantic City, New Jersey",United States,39.3625,-74.425,https://www.wikidata.org/wiki/Q139564,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
+chicago,Chicago,,"Chicago, Illinois",United States,41.88194444444444,-87.62777777777778,https://www.wikidata.org/wiki/Q1297,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 cleveland-ohio,Cleveland,,"Cleveland, Ohio",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 galveston-texas,Galveston,,"Galveston, Texas",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 albany-new-york,Albany,,"Albany, New York",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 hot-springs-arkansas,Hot Springs,,"Hot Springs, Arkansas",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
-detroit-michigan,Detroit,,"Detroit, Michigan",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
-wilmington-north-carolina,Wilmington,,"Wilmington, North Carolina",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
+detroit-michigan,Detroit,,"Detroit, Michigan",United States,42.331666666667,-83.0475,https://www.wikidata.org/wiki/Q12439,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
+wilmington-north-carolina,Wilmington,,"Wilmington, North Carolina",United States,34.223333333333,-77.912222222222,https://www.wikidata.org/wiki/Q659400,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 berkeley-california,Berkeley,,"Berkeley, California",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
-rochester-new-york,"Rochester, New York",,"Rochester, New York",United States,,,https://www.wikidata.org/wiki/Q49218,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
+rochester-new-york,"Rochester, New York",,"Rochester, New York",United States,43.165555555556,-77.611388888889,https://www.wikidata.org/wiki/Q49218,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 england,England,,England,United Kingdom,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
-schenectady,Schenectady,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
+schenectady,Schenectady,,,United States,42.804166666667,-73.929166666667,https://www.wikidata.org/wiki/Q331380,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
 shreveport,Shreveport,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
 sonora,Sonora,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
-stockton,Stockton,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
+stockton,Stockton,,,United States,37.9575,-121.2925,https://www.wikidata.org/wiki/Q49240,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
 utica,Utica,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
 providence,Providence,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
-new-haven,New Haven,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
+new-haven,New Haven,,,United States,41.308333333333,-72.925,https://www.wikidata.org/wiki/Q49145,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
 richmond,Richmond,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
-newark,Newark,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
+newark,Newark,,,United States,40.73555555555556,-74.17222222222222,https://www.wikidata.org/wiki/Q25395,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
 hartford,Hartford,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
 nashville,Nashville,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 pittsburgh,Pittsburg,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
