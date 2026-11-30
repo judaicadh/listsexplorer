@@ -608,13 +608,13 @@
   },
   "statistics-jews-united-states-1880": {
     "images": [],
-    "image_credit": "Page images: HathiTrust, hvd.hnrqec (Harvard University copy, digitized by Google), https://hdl.handle.net/2027/hvd.hnrqec. Images are not copied into this site.",
-    "scope": "All state tables (printed pp. 6–54), the printed national totals (p. 55) and Appendices A–D (pp. 56–59) transcribed from a scan read page by page: 1288 place and organization rows. The errata Note on p. 59 is applied (Zanesville 100, Indianapolis 400, Wabash 125). Places and population figures are not indexed as people. Named congregations and societies are also indexed as a directory list.",
+    "image_credit": "Harvard University copy, digitized by Google and delivered by HathiTrust (hvd.hnrqec). Native page images extracted from the supplied 71-page public-domain PDF. Printed pp. 6–54 are rotated upright; no text is reconstructed or sharpened. Full-resolution PNGs preserve the embedded source pixels. Printed page numbers and supplied PDF positions are recorded separately.",
+    "scope": "Detailed state tables (printed pp. 6–54), the full 54-row recapitulation and its printed grand totals (p. 55), and Appendices A–D (pp. 56–59). This update adds the previously omitted recapitulation body rows, Appendix C abstracts and all 25 Young Men’s Hebrew Association locations. All 59 printed pages have local full-resolution scans. Opening page references are corrected. The errata on p. 59 remain applied to Zanesville (100), Indianapolis (400) and Wabash (125). Existing detailed transcriptions remain drafts pending independent cell-by-cell proofreading; this update is not a claim of a new full-volume proofread.",
     "tables": [
       {
         "id": "maine",
         "title": "Maine",
-        "page": "9",
+        "page": "6",
         "as_of": "1878 (survey blanks sent 1876–1878; published September 1880)",
         "headers": [
           "Place as printed",
@@ -740,12 +740,32 @@
             "6"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 6,
+            "pdf_page": 11,
+            "url": "/images/statistics-1880/p006.png",
+            "thumb": "/images/statistics-1880/p006-thumb.jpg",
+            "label": "Printed p. 6 · PDF p. 11"
+          }
+        ],
+        "row_pages": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ]
       },
       {
         "id": "new-hampshire",
         "title": "New Hampshire",
-        "page": "9",
+        "page": "6",
         "as_of": "1878 (survey blanks sent 1876–1878; published September 1880)",
         "headers": [
           "Place as printed",
@@ -835,12 +855,29 @@
             "15"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 6,
+            "pdf_page": 11,
+            "url": "/images/statistics-1880/p006.png",
+            "thumb": "/images/statistics-1880/p006-thumb.jpg",
+            "label": "Printed p. 6 · PDF p. 11"
+          }
+        ],
+        "row_pages": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ]
       },
       {
         "id": "vermont",
         "title": "Vermont",
-        "page": "9",
+        "page": "6",
         "as_of": "1878 (survey blanks sent 1876–1878; published September 1880)",
         "headers": [
           "Place as printed",
@@ -918,7 +955,23 @@
             "4"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 6,
+            "pdf_page": 11,
+            "url": "/images/statistics-1880/p006.png",
+            "thumb": "/images/statistics-1880/p006-thumb.jpg",
+            "label": "Printed p. 6 · PDF p. 11"
+          }
+        ],
+        "row_pages": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ]
       },
       {
         "id": "rhode-island",
@@ -989,7 +1042,22 @@
             "19"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 7,
+            "pdf_page": 12,
+            "url": "/images/statistics-1880/p007.png",
+            "thumb": "/images/statistics-1880/p007-thumb.jpg",
+            "label": "Printed p. 7 · PDF p. 12"
+          }
+        ],
+        "row_pages": [
+          "7",
+          "7",
+          "7",
+          "7"
+        ]
       },
       {
         "id": "massachusetts",
@@ -1228,7 +1296,36 @@
             ""
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 7,
+            "pdf_page": 12,
+            "url": "/images/statistics-1880/p007.png",
+            "thumb": "/images/statistics-1880/p007-thumb.jpg",
+            "label": "Printed p. 7 · PDF p. 12"
+          }
+        ],
+        "row_pages": [
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "7"
+        ]
       },
       {
         "id": "connecticut",
@@ -1431,7 +1528,33 @@
             "12"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 8,
+            "pdf_page": 13,
+            "url": "/images/statistics-1880/p008.png",
+            "thumb": "/images/statistics-1880/p008-thumb.jpg",
+            "label": "Printed p. 8 · PDF p. 13"
+          }
+        ],
+        "row_pages": [
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8"
+        ]
       },
       {
         "id": "new-york",
@@ -3002,7 +3125,175 @@
             "13"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 9,
+            "pdf_page": 14,
+            "url": "/images/statistics-1880/p009.png",
+            "thumb": "/images/statistics-1880/p009-thumb.jpg",
+            "label": "Printed p. 9 · PDF p. 14"
+          },
+          {
+            "printed_page": 10,
+            "pdf_page": 15,
+            "url": "/images/statistics-1880/p010.png",
+            "thumb": "/images/statistics-1880/p010-thumb.jpg",
+            "label": "Printed p. 10 · PDF p. 15"
+          },
+          {
+            "printed_page": 11,
+            "pdf_page": 16,
+            "url": "/images/statistics-1880/p011.png",
+            "thumb": "/images/statistics-1880/p011-thumb.jpg",
+            "label": "Printed p. 11 · PDF p. 16"
+          },
+          {
+            "printed_page": 12,
+            "pdf_page": 17,
+            "url": "/images/statistics-1880/p012.png",
+            "thumb": "/images/statistics-1880/p012-thumb.jpg",
+            "label": "Printed p. 12 · PDF p. 17"
+          },
+          {
+            "printed_page": 13,
+            "pdf_page": 18,
+            "url": "/images/statistics-1880/p013.png",
+            "thumb": "/images/statistics-1880/p013-thumb.jpg",
+            "label": "Printed p. 13 · PDF p. 18"
+          }
+        ],
+        "row_pages": [
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "10",
+          "10",
+          "10",
+          "10",
+          "10",
+          "10",
+          "10",
+          "10",
+          "10",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "11",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13"
+        ]
       },
       {
         "id": "new-jersey",
@@ -3325,7 +3616,43 @@
             "67"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 14,
+            "pdf_page": 19,
+            "url": "/images/statistics-1880/p014.png",
+            "thumb": "/images/statistics-1880/p014-thumb.jpg",
+            "label": "Printed p. 14 · PDF p. 19"
+          }
+        ],
+        "row_pages": [
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14"
+        ]
       },
       {
         "id": "pennsylvania",
@@ -4476,7 +4803,133 @@
             "8"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 15,
+            "pdf_page": 20,
+            "url": "/images/statistics-1880/p015.png",
+            "thumb": "/images/statistics-1880/p015-thumb.jpg",
+            "label": "Printed p. 15 · PDF p. 20"
+          },
+          {
+            "printed_page": 16,
+            "pdf_page": 21,
+            "url": "/images/statistics-1880/p016.png",
+            "thumb": "/images/statistics-1880/p016-thumb.jpg",
+            "label": "Printed p. 16 · PDF p. 21"
+          },
+          {
+            "printed_page": 17,
+            "pdf_page": 22,
+            "url": "/images/statistics-1880/p017.png",
+            "thumb": "/images/statistics-1880/p017-thumb.jpg",
+            "label": "Printed p. 17 · PDF p. 22"
+          },
+          {
+            "printed_page": 18,
+            "pdf_page": 23,
+            "url": "/images/statistics-1880/p018.png",
+            "thumb": "/images/statistics-1880/p018-thumb.jpg",
+            "label": "Printed p. 18 · PDF p. 23"
+          }
+        ],
+        "row_pages": [
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "17",
+          "18",
+          "18",
+          "18",
+          "18",
+          "18",
+          "18",
+          "18"
+        ]
       },
       {
         "id": "delaware",
@@ -4571,7 +5024,24 @@
             "14"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 18,
+            "pdf_page": 23,
+            "url": "/images/statistics-1880/p018.png",
+            "thumb": "/images/statistics-1880/p018-thumb.jpg",
+            "label": "Printed p. 18 · PDF p. 23"
+          }
+        ],
+        "row_pages": [
+          "18",
+          "18",
+          "18",
+          "18",
+          "18",
+          "18"
+        ]
       },
       {
         "id": "district-of-columbia",
@@ -4654,7 +5124,23 @@
             "133"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 18,
+            "pdf_page": 23,
+            "url": "/images/statistics-1880/p018.png",
+            "thumb": "/images/statistics-1880/p018-thumb.jpg",
+            "label": "Printed p. 18 · PDF p. 23"
+          }
+        ],
+        "row_pages": [
+          "18",
+          "18",
+          "18",
+          "18",
+          "18"
+        ]
       },
       {
         "id": "maryland",
@@ -5025,7 +5511,47 @@
             "32"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 19,
+            "pdf_page": 24,
+            "url": "/images/statistics-1880/p019.png",
+            "thumb": "/images/statistics-1880/p019-thumb.jpg",
+            "label": "Printed p. 19 · PDF p. 24"
+          }
+        ],
+        "row_pages": [
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19"
+        ]
       },
       {
         "id": "virginia",
@@ -5312,7 +5838,40 @@
             "1"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 20,
+            "pdf_page": 25,
+            "url": "/images/statistics-1880/p020.png",
+            "thumb": "/images/statistics-1880/p020-thumb.jpg",
+            "label": "Printed p. 20 · PDF p. 25"
+          }
+        ],
+        "row_pages": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ]
       },
       {
         "id": "west-virginia",
@@ -5455,7 +6014,28 @@
             "3"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 21,
+            "pdf_page": 26,
+            "url": "/images/statistics-1880/p021.png",
+            "thumb": "/images/statistics-1880/p021-thumb.jpg",
+            "label": "Printed p. 21 · PDF p. 26"
+          }
+        ],
+        "row_pages": [
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21"
+        ]
       },
       {
         "id": "north-carolina",
@@ -5682,7 +6262,35 @@
             "2"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 21,
+            "pdf_page": 26,
+            "url": "/images/statistics-1880/p021.png",
+            "thumb": "/images/statistics-1880/p021-thumb.jpg",
+            "label": "Printed p. 21 · PDF p. 26"
+          }
+        ],
+        "row_pages": [
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21",
+          "21"
+        ]
       },
       {
         "id": "south-carolina",
@@ -6113,7 +6721,59 @@
             "15"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 22,
+            "pdf_page": 27,
+            "url": "/images/statistics-1880/p022.png",
+            "thumb": "/images/statistics-1880/p022-thumb.jpg",
+            "label": "Printed p. 22 · PDF p. 27"
+          },
+          {
+            "printed_page": 23,
+            "pdf_page": 28,
+            "url": "/images/statistics-1880/p023.png",
+            "thumb": "/images/statistics-1880/p023-thumb.jpg",
+            "label": "Printed p. 23 · PDF p. 28"
+          }
+        ],
+        "row_pages": [
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "22",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23"
+        ]
       },
       {
         "id": "florida",
@@ -6364,7 +7024,37 @@
             "4"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 23,
+            "pdf_page": 28,
+            "url": "/images/statistics-1880/p023.png",
+            "thumb": "/images/statistics-1880/p023-thumb.jpg",
+            "label": "Printed p. 23 · PDF p. 28"
+          }
+        ],
+        "row_pages": [
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23",
+          "23"
+        ]
       },
       {
         "id": "georgia",
@@ -6807,7 +7497,60 @@
             "7"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 24,
+            "pdf_page": 29,
+            "url": "/images/statistics-1880/p024.png",
+            "thumb": "/images/statistics-1880/p024-thumb.jpg",
+            "label": "Printed p. 24 · PDF p. 29"
+          },
+          {
+            "printed_page": 25,
+            "pdf_page": 30,
+            "url": "/images/statistics-1880/p025.png",
+            "thumb": "/images/statistics-1880/p025-thumb.jpg",
+            "label": "Printed p. 25 · PDF p. 30"
+          }
+        ],
+        "row_pages": [
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "24",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25"
+        ]
       },
       {
         "id": "alabama",
@@ -7274,7 +8017,62 @@
             "22"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 25,
+            "pdf_page": 30,
+            "url": "/images/statistics-1880/p025.png",
+            "thumb": "/images/statistics-1880/p025-thumb.jpg",
+            "label": "Printed p. 25 · PDF p. 30"
+          },
+          {
+            "printed_page": 26,
+            "pdf_page": 31,
+            "url": "/images/statistics-1880/p026.png",
+            "thumb": "/images/statistics-1880/p026-thumb.jpg",
+            "label": "Printed p. 26 · PDF p. 31"
+          }
+        ],
+        "row_pages": [
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "25",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26"
+        ]
       },
       {
         "id": "mississippi",
@@ -7645,7 +8443,54 @@
             "32"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 26,
+            "pdf_page": 31,
+            "url": "/images/statistics-1880/p026.png",
+            "thumb": "/images/statistics-1880/p026-thumb.jpg",
+            "label": "Printed p. 26 · PDF p. 31"
+          },
+          {
+            "printed_page": 27,
+            "pdf_page": 32,
+            "url": "/images/statistics-1880/p027.png",
+            "thumb": "/images/statistics-1880/p027-thumb.jpg",
+            "label": "Printed p. 27 · PDF p. 32"
+          }
+        ],
+        "row_pages": [
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "26",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27"
+        ]
       },
       {
         "id": "louisiana",
@@ -8136,7 +8981,64 @@
             "31"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 27,
+            "pdf_page": 32,
+            "url": "/images/statistics-1880/p027.png",
+            "thumb": "/images/statistics-1880/p027-thumb.jpg",
+            "label": "Printed p. 27 · PDF p. 32"
+          },
+          {
+            "printed_page": 28,
+            "pdf_page": 33,
+            "url": "/images/statistics-1880/p028.png",
+            "thumb": "/images/statistics-1880/p028-thumb.jpg",
+            "label": "Printed p. 28 · PDF p. 33"
+          }
+        ],
+        "row_pages": [
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28",
+          "28"
+        ]
       },
       {
         "id": "texas",
@@ -8639,7 +9541,65 @@
             "17"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 29,
+            "pdf_page": 34,
+            "url": "/images/statistics-1880/p029.png",
+            "thumb": "/images/statistics-1880/p029-thumb.jpg",
+            "label": "Printed p. 29 · PDF p. 34"
+          },
+          {
+            "printed_page": 30,
+            "pdf_page": 35,
+            "url": "/images/statistics-1880/p030.png",
+            "thumb": "/images/statistics-1880/p030-thumb.jpg",
+            "label": "Printed p. 30 · PDF p. 35"
+          }
+        ],
+        "row_pages": [
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30"
+        ]
       },
       {
         "id": "ohio",
@@ -9562,7 +10522,107 @@
             "9"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 30,
+            "pdf_page": 35,
+            "url": "/images/statistics-1880/p030.png",
+            "thumb": "/images/statistics-1880/p030-thumb.jpg",
+            "label": "Printed p. 30 · PDF p. 35"
+          },
+          {
+            "printed_page": 31,
+            "pdf_page": 36,
+            "url": "/images/statistics-1880/p031.png",
+            "thumb": "/images/statistics-1880/p031-thumb.jpg",
+            "label": "Printed p. 31 · PDF p. 36"
+          },
+          {
+            "printed_page": 32,
+            "pdf_page": 37,
+            "url": "/images/statistics-1880/p032.png",
+            "thumb": "/images/statistics-1880/p032-thumb.jpg",
+            "label": "Printed p. 32 · PDF p. 37"
+          }
+        ],
+        "row_pages": [
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "31",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32",
+          "32"
+        ]
       },
       {
         "id": "indiana",
@@ -10365,7 +11425,90 @@
             "3"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 33,
+            "pdf_page": 38,
+            "url": "/images/statistics-1880/p033.png",
+            "thumb": "/images/statistics-1880/p033-thumb.jpg",
+            "label": "Printed p. 33 · PDF p. 38"
+          },
+          {
+            "printed_page": 34,
+            "pdf_page": 39,
+            "url": "/images/statistics-1880/p034.png",
+            "thumb": "/images/statistics-1880/p034-thumb.jpg",
+            "label": "Printed p. 34 · PDF p. 39"
+          }
+        ],
+        "row_pages": [
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "33",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34"
+        ]
       },
       {
         "id": "illinois",
@@ -11348,7 +12491,112 @@
             "4"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 35,
+            "pdf_page": 40,
+            "url": "/images/statistics-1880/p035.png",
+            "thumb": "/images/statistics-1880/p035-thumb.jpg",
+            "label": "Printed p. 35 · PDF p. 40"
+          },
+          {
+            "printed_page": 36,
+            "pdf_page": 41,
+            "url": "/images/statistics-1880/p036.png",
+            "thumb": "/images/statistics-1880/p036-thumb.jpg",
+            "label": "Printed p. 36 · PDF p. 41"
+          },
+          {
+            "printed_page": 37,
+            "pdf_page": 42,
+            "url": "/images/statistics-1880/p037.png",
+            "thumb": "/images/statistics-1880/p037-thumb.jpg",
+            "label": "Printed p. 37 · PDF p. 42"
+          }
+        ],
+        "row_pages": [
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "35",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "36",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37",
+          "37"
+        ]
       },
       {
         "id": "kentucky",
@@ -11875,7 +13123,67 @@
             "18"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 38,
+            "pdf_page": 43,
+            "url": "/images/statistics-1880/p038.png",
+            "thumb": "/images/statistics-1880/p038-thumb.jpg",
+            "label": "Printed p. 38 · PDF p. 43"
+          },
+          {
+            "printed_page": 39,
+            "pdf_page": 44,
+            "url": "/images/statistics-1880/p039.png",
+            "thumb": "/images/statistics-1880/p039-thumb.jpg",
+            "label": "Printed p. 39 · PDF p. 44"
+          }
+        ],
+        "row_pages": [
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "38",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39"
+        ]
       },
       {
         "id": "tennessee",
@@ -12138,7 +13446,38 @@
             "81"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 39,
+            "pdf_page": 44,
+            "url": "/images/statistics-1880/p039.png",
+            "thumb": "/images/statistics-1880/p039-thumb.jpg",
+            "label": "Printed p. 39 · PDF p. 44"
+          }
+        ],
+        "row_pages": [
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39",
+          "39"
+        ]
       },
       {
         "id": "michigan",
@@ -12641,7 +13980,65 @@
             "72"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 40,
+            "pdf_page": 45,
+            "url": "/images/statistics-1880/p040.png",
+            "thumb": "/images/statistics-1880/p040-thumb.jpg",
+            "label": "Printed p. 40 · PDF p. 45"
+          },
+          {
+            "printed_page": 41,
+            "pdf_page": 46,
+            "url": "/images/statistics-1880/p041.png",
+            "thumb": "/images/statistics-1880/p041-thumb.jpg",
+            "label": "Printed p. 41 · PDF p. 46"
+          }
+        ],
+        "row_pages": [
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "40",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41"
+        ]
       },
       {
         "id": "wisconsin",
@@ -12952,7 +14349,42 @@
             ""
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 41,
+            "pdf_page": 46,
+            "url": "/images/statistics-1880/p041.png",
+            "thumb": "/images/statistics-1880/p041-thumb.jpg",
+            "label": "Printed p. 41 · PDF p. 46"
+          }
+        ],
+        "row_pages": [
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41",
+          "41"
+        ]
       },
       {
         "id": "minnesota",
@@ -13023,7 +14455,22 @@
             "4"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 42,
+            "pdf_page": 47,
+            "url": "/images/statistics-1880/p042.png",
+            "thumb": "/images/statistics-1880/p042-thumb.jpg",
+            "label": "Printed p. 42 · PDF p. 47"
+          }
+        ],
+        "row_pages": [
+          "42",
+          "42",
+          "42",
+          "42"
+        ]
       },
       {
         "id": "iowa",
@@ -13562,7 +15009,68 @@
             "6"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 42,
+            "pdf_page": 47,
+            "url": "/images/statistics-1880/p042.png",
+            "thumb": "/images/statistics-1880/p042-thumb.jpg",
+            "label": "Printed p. 42 · PDF p. 47"
+          },
+          {
+            "printed_page": 43,
+            "pdf_page": 48,
+            "url": "/images/statistics-1880/p043.png",
+            "thumb": "/images/statistics-1880/p043-thumb.jpg",
+            "label": "Printed p. 43 · PDF p. 48"
+          }
+        ],
+        "row_pages": [
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "42",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43",
+          "43"
+        ]
       },
       {
         "id": "missouri",
@@ -14077,7 +15585,66 @@
             "17"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 44,
+            "pdf_page": 49,
+            "url": "/images/statistics-1880/p044.png",
+            "thumb": "/images/statistics-1880/p044-thumb.jpg",
+            "label": "Printed p. 44 · PDF p. 49"
+          },
+          {
+            "printed_page": 45,
+            "pdf_page": 50,
+            "url": "/images/statistics-1880/p045.png",
+            "thumb": "/images/statistics-1880/p045-thumb.jpg",
+            "label": "Printed p. 45 · PDF p. 50"
+          }
+        ],
+        "row_pages": [
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "44",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45"
+        ]
       },
       {
         "id": "arkansas",
@@ -14460,7 +16027,55 @@
             "9"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 45,
+            "pdf_page": 50,
+            "url": "/images/statistics-1880/p045.png",
+            "thumb": "/images/statistics-1880/p045-thumb.jpg",
+            "label": "Printed p. 45 · PDF p. 50"
+          },
+          {
+            "printed_page": 46,
+            "pdf_page": 51,
+            "url": "/images/statistics-1880/p046.png",
+            "thumb": "/images/statistics-1880/p046-thumb.jpg",
+            "label": "Printed p. 46 · PDF p. 51"
+          }
+        ],
+        "row_pages": [
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "45",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46",
+          "46"
+        ]
       },
       {
         "id": "kansas",
@@ -14771,7 +16386,42 @@
             "2"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 47,
+            "pdf_page": 52,
+            "url": "/images/statistics-1880/p047.png",
+            "thumb": "/images/statistics-1880/p047-thumb.jpg",
+            "label": "Printed p. 47 · PDF p. 52"
+          }
+        ],
+        "row_pages": [
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47",
+          "47"
+        ]
       },
       {
         "id": "california",
@@ -15958,7 +17608,136 @@
             "43"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 48,
+            "pdf_page": 53,
+            "url": "/images/statistics-1880/p048.png",
+            "thumb": "/images/statistics-1880/p048-thumb.jpg",
+            "label": "Printed p. 48 · PDF p. 53"
+          },
+          {
+            "printed_page": 49,
+            "pdf_page": 54,
+            "url": "/images/statistics-1880/p049.png",
+            "thumb": "/images/statistics-1880/p049-thumb.jpg",
+            "label": "Printed p. 49 · PDF p. 54"
+          },
+          {
+            "printed_page": 50,
+            "pdf_page": 55,
+            "url": "/images/statistics-1880/p050.png",
+            "thumb": "/images/statistics-1880/p050-thumb.jpg",
+            "label": "Printed p. 50 · PDF p. 55"
+          },
+          {
+            "printed_page": 51,
+            "pdf_page": 56,
+            "url": "/images/statistics-1880/p051.png",
+            "thumb": "/images/statistics-1880/p051-thumb.jpg",
+            "label": "Printed p. 51 · PDF p. 56"
+          }
+        ],
+        "row_pages": [
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "48",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51"
+        ]
       },
       {
         "id": "oregon",
@@ -16173,7 +17952,34 @@
             "23"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 51,
+            "pdf_page": 56,
+            "url": "/images/statistics-1880/p051.png",
+            "thumb": "/images/statistics-1880/p051-thumb.jpg",
+            "label": "Printed p. 51 · PDF p. 56"
+          }
+        ],
+        "row_pages": [
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51",
+          "51"
+        ]
       },
       {
         "id": "nebraska",
@@ -16316,7 +18122,28 @@
             "18"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 52,
+            "pdf_page": 57,
+            "url": "/images/statistics-1880/p052.png",
+            "thumb": "/images/statistics-1880/p052-thumb.jpg",
+            "label": "Printed p. 52 · PDF p. 57"
+          }
+        ],
+        "row_pages": [
+          "52",
+          "52",
+          "52",
+          "52",
+          "52",
+          "52",
+          "52",
+          "52",
+          "52",
+          "52"
+        ]
       },
       {
         "id": "montana",
@@ -16363,7 +18190,20 @@
             "112"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 52,
+            "pdf_page": 57,
+            "url": "/images/statistics-1880/p052.png",
+            "thumb": "/images/statistics-1880/p052-thumb.jpg",
+            "label": "Printed p. 52 · PDF p. 57"
+          }
+        ],
+        "row_pages": [
+          "52",
+          "52"
+        ]
       },
       {
         "id": "utah",
@@ -16470,7 +18310,25 @@
             "15"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 52,
+            "pdf_page": 57,
+            "url": "/images/statistics-1880/p052.png",
+            "thumb": "/images/statistics-1880/p052-thumb.jpg",
+            "label": "Printed p. 52 · PDF p. 57"
+          }
+        ],
+        "row_pages": [
+          "52",
+          "52",
+          "52",
+          "52",
+          "52",
+          "52",
+          "52"
+        ]
       },
       {
         "id": "nevada",
@@ -16637,7 +18495,30 @@
             "2"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 53,
+            "pdf_page": 58,
+            "url": "/images/statistics-1880/p053.png",
+            "thumb": "/images/statistics-1880/p053-thumb.jpg",
+            "label": "Printed p. 53 · PDF p. 58"
+          }
+        ],
+        "row_pages": [
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53"
+        ]
       },
       {
         "id": "colorado",
@@ -16780,7 +18661,28 @@
             "54"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 53,
+            "pdf_page": 58,
+            "url": "/images/statistics-1880/p053.png",
+            "thumb": "/images/statistics-1880/p053-thumb.jpg",
+            "label": "Printed p. 53 · PDF p. 58"
+          }
+        ],
+        "row_pages": [
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53",
+          "53"
+        ]
       },
       {
         "id": "new-mexico",
@@ -16815,7 +18717,19 @@
             "108"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 53,
+            "pdf_page": 58,
+            "url": "/images/statistics-1880/p053.png",
+            "thumb": "/images/statistics-1880/p053-thumb.jpg",
+            "label": "Printed p. 53 · PDF p. 58"
+          }
+        ],
+        "row_pages": [
+          "53"
+        ]
       },
       {
         "id": "dakota",
@@ -16850,7 +18764,19 @@
             "19"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 53,
+            "pdf_page": 58,
+            "url": "/images/statistics-1880/p053.png",
+            "thumb": "/images/statistics-1880/p053-thumb.jpg",
+            "label": "Printed p. 53 · PDF p. 58"
+          }
+        ],
+        "row_pages": [
+          "53"
+        ]
       },
       {
         "id": "arizona",
@@ -16909,7 +18835,21 @@
             "6"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 54,
+            "pdf_page": 59,
+            "url": "/images/statistics-1880/p054.png",
+            "thumb": "/images/statistics-1880/p054-thumb.jpg",
+            "label": "Printed p. 54 · PDF p. 59"
+          }
+        ],
+        "row_pages": [
+          "54",
+          "54",
+          "54"
+        ]
       },
       {
         "id": "idaho",
@@ -17016,7 +18956,25 @@
             "3"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 54,
+            "pdf_page": 59,
+            "url": "/images/statistics-1880/p054.png",
+            "thumb": "/images/statistics-1880/p054-thumb.jpg",
+            "label": "Printed p. 54 · PDF p. 59"
+          }
+        ],
+        "row_pages": [
+          "54",
+          "54",
+          "54",
+          "54",
+          "54",
+          "54",
+          "54"
+        ]
       },
       {
         "id": "washington-territory",
@@ -17111,7 +19069,24 @@
             "10"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 54,
+            "pdf_page": 59,
+            "url": "/images/statistics-1880/p054.png",
+            "thumb": "/images/statistics-1880/p054-thumb.jpg",
+            "label": "Printed p. 54 · PDF p. 59"
+          }
+        ],
+        "row_pages": [
+          "54",
+          "54",
+          "54",
+          "54",
+          "54",
+          "54"
+        ]
       },
       {
         "id": "wyoming-territory",
@@ -17146,7 +19121,590 @@
             "40"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 54,
+            "pdf_page": 59,
+            "url": "/images/statistics-1880/p054.png",
+            "thumb": "/images/statistics-1880/p054-thumb.jpg",
+            "label": "Printed p. 54 · PDF p. 59"
+          }
+        ],
+        "row_pages": [
+          "54"
+        ]
+      },
+      {
+        "id": "recapitulation-state-rows",
+        "title": "Recapitulation: all printed state, city and institutional rows",
+        "page": "55",
+        "page_label": "printed p.",
+        "as_of": "1878",
+        "headers": [
+          "Row",
+          "Congregations",
+          "Members",
+          "Value of real estate",
+          "Value of other property",
+          "Children attending religious schools",
+          "Population"
+        ],
+        "rows": [
+          [
+            "Alabama",
+            "8",
+            "254",
+            "$39,000",
+            "$9,700",
+            "257",
+            "2,045"
+          ],
+          [
+            "Arizona",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "48"
+          ],
+          [
+            "Arkansas",
+            "4",
+            "165",
+            "22,000",
+            "225",
+            "150",
+            "1,466"
+          ],
+          [
+            "California",
+            "12",
+            "613",
+            "288,500",
+            "8,300",
+            "678",
+            "18,580"
+          ],
+          [
+            "San Francisco Orphan Asylum",
+            "",
+            "",
+            "82,000",
+            "52,152",
+            "",
+            ""
+          ],
+          [
+            "Colorado",
+            "1",
+            "31",
+            "3,800",
+            "1,000",
+            "35",
+            "422"
+          ],
+          [
+            "Connecticut",
+            "3",
+            "169",
+            "29,000",
+            "",
+            "170",
+            "1,492"
+          ],
+          [
+            "Dakota",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "19"
+          ],
+          [
+            "Delaware",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "585"
+          ],
+          [
+            "District of Columbia",
+            "3",
+            "144",
+            "28,500",
+            "700",
+            "158",
+            "1,508"
+          ],
+          [
+            "Florida",
+            "1",
+            "",
+            "",
+            "",
+            "20",
+            "772"
+          ],
+          [
+            "Georgia",
+            "7",
+            "313",
+            "63,450",
+            "9,800",
+            "266",
+            "2,704"
+          ],
+          [
+            "Idaho",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "85"
+          ],
+          [
+            "Illinois",
+            "10",
+            "567",
+            "257,200",
+            "29,100",
+            "675",
+            "12,625"
+          ],
+          [
+            "Indiana",
+            "14",
+            "378",
+            "82,100",
+            "300",
+            "469",
+            "3,381"
+          ],
+          [
+            "Iowa",
+            "3",
+            "91",
+            "18,000",
+            "950",
+            "65",
+            "1,245"
+          ],
+          [
+            "Kansas",
+            "2",
+            "56",
+            "12,000",
+            "400",
+            "65",
+            "819"
+          ],
+          [
+            "Kentucky",
+            "4",
+            "285",
+            "156,000",
+            "",
+            "368",
+            "3,602"
+          ],
+          [
+            "Louisiana",
+            "13",
+            "495",
+            "236,250",
+            "94,500",
+            "372",
+            "7,538"
+          ],
+          [
+            "Maine",
+            "1",
+            "",
+            "",
+            "",
+            "",
+            "500"
+          ],
+          [
+            "Maryland",
+            "1",
+            "32",
+            "8,000",
+            "",
+            "62",
+            "337"
+          ],
+          [
+            "Baltimore",
+            "13",
+            "",
+            "52,000",
+            "21,525",
+            "",
+            "10,000"
+          ],
+          [
+            "Massachusetts",
+            "9",
+            "",
+            "31,200",
+            "3,700",
+            "317",
+            "8,500"
+          ],
+          [
+            "Michigan",
+            "6",
+            "263",
+            "31,000",
+            "3,300",
+            "276",
+            "3,233"
+          ],
+          [
+            "Minnesota",
+            "1",
+            "28",
+            "3,300",
+            "",
+            "16",
+            "414"
+          ],
+          [
+            "Mississippi",
+            "8",
+            "239",
+            "29,000",
+            "1,600",
+            "194",
+            "2,262"
+          ],
+          [
+            "Missouri",
+            "5",
+            "506",
+            "166,000",
+            "12,000",
+            "313",
+            "7,380"
+          ],
+          [
+            "Montana",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "131"
+          ],
+          [
+            "Nebraska",
+            "1",
+            "20",
+            "1,400",
+            "",
+            "35",
+            "222"
+          ],
+          [
+            "Nevada",
+            "1",
+            "29",
+            "",
+            "",
+            "",
+            "780"
+          ],
+          [
+            "New Hampshire",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "150"
+          ],
+          [
+            "New Jersey",
+            "8",
+            "229",
+            "71,500",
+            "5,450",
+            "193",
+            "5,593"
+          ],
+          [
+            "New Mexico",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "108"
+          ],
+          [
+            "New York State",
+            "32",
+            "1021",
+            "247,500",
+            "25,975",
+            "1,239",
+            "20,565"
+          ],
+          [
+            "New York City",
+            "20",
+            "2351",
+            "1,611,000",
+            "1,042,000",
+            "1,998",
+            "60,000"
+          ],
+          [
+            "North Carolina",
+            "2",
+            "65",
+            "20,000",
+            "300",
+            "72",
+            "820"
+          ],
+          [
+            "Ohio",
+            "19",
+            "442",
+            "52,000",
+            "28,300",
+            "506",
+            "6,581"
+          ],
+          [
+            "Cincinnati",
+            "5",
+            "572",
+            "273,000",
+            "35,700",
+            "535",
+            "8,000"
+          ],
+          [
+            "Hospital",
+            "",
+            "",
+            "",
+            "47,000",
+            "",
+            ""
+          ],
+          [
+            "Cleveland Or. Asy'lm",
+            "",
+            "",
+            "",
+            "310,000",
+            "",
+            ""
+          ],
+          [
+            "Oregon",
+            "2",
+            "60",
+            "10,000",
+            "200",
+            "65",
+            "868"
+          ],
+          [
+            "Pennsylvania",
+            "18",
+            "511",
+            "106,000",
+            "12,200",
+            "505",
+            "6,079"
+          ],
+          [
+            "Philadelphia",
+            "8",
+            "1458",
+            "469,000",
+            "194,600",
+            "1,395",
+            "12,000"
+          ],
+          [
+            "Rhode Island",
+            "2",
+            "105",
+            "",
+            "1,000",
+            "55",
+            "1,000"
+          ],
+          [
+            "South Carolina",
+            "3",
+            "110",
+            "52,000",
+            "27,068",
+            "171",
+            "1,415"
+          ],
+          [
+            "Tennessee",
+            "7",
+            "271",
+            "69,000",
+            "2,500",
+            "340",
+            "3,751"
+          ],
+          [
+            "Texas",
+            "7",
+            "210",
+            "75,000",
+            "400",
+            "293",
+            "3,300"
+          ],
+          [
+            "Utah",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "258"
+          ],
+          [
+            "Vermont",
+            "1",
+            "19",
+            "",
+            "",
+            "",
+            "120"
+          ],
+          [
+            "Virginia",
+            "8",
+            "291",
+            "38,000",
+            "2,835",
+            "405",
+            "2,506"
+          ],
+          [
+            "Washington Ter'ty",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "145"
+          ],
+          [
+            "West Virginia",
+            "2",
+            "58",
+            "2,000",
+            "1,250",
+            "54",
+            "511"
+          ],
+          [
+            "Wisconsin",
+            "3",
+            "95",
+            "53,000",
+            "",
+            "99",
+            "2,559"
+          ],
+          [
+            "Wyoming",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "40"
+          ]
+        ],
+        "csv_url": "/assets/reviews/statistics-1880/recapitulation-state-rows.csv",
+        "notes": "Blank cells remain blank; they are not zeros. State rows, separately listed cities and institutional asset rows are reproduced in printed order. New York City ditto marks are expanded. The 54 body rows sum to 278 congregations, 12,546 members, $4,788,700 real estate, $1,986,030 other property, 12,886 schoolchildren and 229,064 population. The printed grand totals instead give $1,860,030 other property and 230,257 population. These historical discrepancies are retained, not silently corrected. Summary figures may differ from the detailed state tables. Property is not a donation amount.",
+        "scan_links": [
+          {
+            "printed_page": 55,
+            "pdf_page": 60,
+            "url": "/images/statistics-1880/p055.png",
+            "thumb": "/images/statistics-1880/p055-thumb.jpg",
+            "label": "Printed p. 55 · PDF p. 60"
+          }
+        ],
+        "row_pages": [
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55",
+          "55"
+        ]
       },
       {
         "id": "recapitulation-totals",
@@ -17162,7 +19720,7 @@
           "Children attending religious schools",
           "Population"
         ],
-        "notes": "Only the printed grand totals are transcribed; the state-by-state recapitulation on p. 55 is printed sideways and is left to the page image. The preface estimates 250,000 Jews in the United States after allowing for places that did not reply.",
+        "notes": "Printed grand totals, preserved independently of the body rows in the preceding table. Other-property and population totals do not equal the sums of the printed body rows; see the discrepancy note above. The preface estimates 250,000 Jews after allowing for places that did not reply.",
         "csv_url": "/assets/reviews/statistics-1880/recapitulation-totals.csv",
         "rows": [
           [
@@ -17175,7 +19733,16 @@
             "230,257"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 55,
+            "pdf_page": 60,
+            "url": "/images/statistics-1880/p055.png",
+            "thumb": "/images/statistics-1880/p055-thumb.jpg",
+            "label": "Printed p. 55 · PDF p. 60"
+          }
+        ]
       },
       {
         "id": "appendix-a-jewish-orders",
@@ -17226,7 +19793,16 @@
             "$21,964.23"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 56,
+            "pdf_page": 61,
+            "url": "/images/statistics-1880/p056.png",
+            "thumb": "/images/statistics-1880/p056-thumb.jpg",
+            "label": "Printed p. 56 · PDF p. 61"
+          }
+        ]
       },
       {
         "id": "appendix-b-institutions",
@@ -17238,7 +19814,7 @@
           "Institution as printed (or number of free schools)",
           "City"
         ],
-        "notes": "Ditto marks are expanded. The Union of American Hebrew Congregations had 118 congregations (report of July 1879, Appendix C, p. 57).",
+        "notes": "Ditto marks are expanded. Free-school counts refer to schools for Hebrew and religious instruction, irrespective of those established by congregations. Institutional descriptions continue in Appendix C.",
         "csv_url": "/assets/reviews/statistics-1880/appendix-b-institutions.csv",
         "rows": [
           [
@@ -17352,7 +19928,259 @@
             "San Francisco"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 56,
+            "pdf_page": 61,
+            "url": "/images/statistics-1880/p056.png",
+            "thumb": "/images/statistics-1880/p056-thumb.jpg",
+            "label": "Printed p. 56 · PDF p. 61"
+          },
+          {
+            "printed_page": 57,
+            "pdf_page": 62,
+            "url": "/images/statistics-1880/p057.png",
+            "thumb": "/images/statistics-1880/p057-thumb.jpg",
+            "label": "Printed p. 57 · PDF p. 62"
+          }
+        ]
+      },
+      {
+        "id": "appendix-c-organizations",
+        "title": "Appendix C: Union, college and Board",
+        "page": "57–58",
+        "page_label": "printed p.",
+        "as_of": "1879–1880",
+        "headers": [
+          "Organization",
+          "Reported information",
+          "Printed pages"
+        ],
+        "rows": [
+          [
+            "Union of American Hebrew Congregations",
+            "118 congregations (July 1879 report); preparatory schools in Cincinnati and New York; religious and educational purposes.",
+            "57-58"
+          ],
+          [
+            "Hebrew Union College",
+            "Gratuitous Hebrew, classical and rabbinical instruction; Board of Governors of twenty-four members; open to all denominations.",
+            "58"
+          ],
+          [
+            "Board of Delegates on Civil and Religious Rights",
+            "Appointed by the UAHC Executive Board; seat in New York City; predecessor Board amalgamated with UAHC in 5639-1878.",
+            "58"
+          ]
+        ],
+        "csv_url": "/assets/reviews/statistics-1880/appendix-c-organizations.csv",
+        "notes": "Editorial abstracts of the institutional descriptions. The figure 118 is constituent congregations in the July 1879 report; twenty-four refers to the college Board of Governors, not students.",
+        "scan_links": [
+          {
+            "printed_page": 57,
+            "pdf_page": 62,
+            "url": "/images/statistics-1880/p057.png",
+            "thumb": "/images/statistics-1880/p057-thumb.jpg",
+            "label": "Printed p. 57 · PDF p. 62"
+          },
+          {
+            "printed_page": 58,
+            "pdf_page": 63,
+            "url": "/images/statistics-1880/p058.png",
+            "thumb": "/images/statistics-1880/p058-thumb.jpg",
+            "label": "Printed p. 58 · PDF p. 63"
+          }
+        ],
+        "row_pages": [
+          "57-58",
+          "58",
+          "58"
+        ]
+      },
+      {
+        "id": "young-mens-hebrew-associations",
+        "title": "Young Men’s Hebrew Associations: locations",
+        "page": "58–59",
+        "page_label": "printed p.",
+        "as_of": "1880 publication",
+        "headers": [
+          "Association category as printed",
+          "Place as printed",
+          "Editorial note"
+        ],
+        "rows": [
+          [
+            "Young Men’s Hebrew Associations",
+            "New York",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Philadelphia",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Newark, N. J.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Pittsburgh",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "St. Louis",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Cincinnati",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Washington, D. C.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Charleston, S. C.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "San Francisco",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Portland, Oregon",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Harlem, N. Y.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Baltimore, Md.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Chicago",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Brooklyn, N. Y.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Albany, N. Y.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Troy, N. Y.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Atlanta, Ga.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Macon, Ga.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "New Orleans, La.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Louisville, Ky.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Wilkesbarre",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Buffalo",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Madison, Md.",
+            "Madison, Md. is retained as printed; locality identification is unresolved."
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Donaldsonville, La.",
+            ""
+          ],
+          [
+            "Young Men’s Hebrew Associations",
+            "Hartford, Conn.",
+            ""
+          ]
+        ],
+        "csv_url": "/assets/reviews/statistics-1880/young-mens-hebrew-associations.csv",
+        "notes": "Twenty-five named locations, in printed order. Brooklyn, Albany and Troy, N.Y., and Atlanta and Macon, Ga., are split into individual places. The description on p. 58 concerns lectures, social culture, reading rooms and libraries. These are association locations, not individual members or subscriber addresses.",
+        "scan_links": [
+          {
+            "printed_page": 58,
+            "pdf_page": 63,
+            "url": "/images/statistics-1880/p058.png",
+            "thumb": "/images/statistics-1880/p058-thumb.jpg",
+            "label": "Printed p. 58 · PDF p. 63"
+          },
+          {
+            "printed_page": 59,
+            "pdf_page": 64,
+            "url": "/images/statistics-1880/p059.png",
+            "thumb": "/images/statistics-1880/p059-thumb.jpg",
+            "label": "Printed p. 59 · PDF p. 64"
+          }
+        ],
+        "row_pages": [
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59",
+          "59"
+        ]
       },
       {
         "id": "appendix-d-newspapers",
@@ -17363,7 +20191,7 @@
           "Title as printed",
           "Place"
         ],
-        "notes": "Footnote: the original Occident was published by Rev. Isaac Leeser for twenty-five years, and for one year by Mayer Sulzberger, in Philadelphia. Young Men's Hebrew Associations are listed on p. 59 in 26 cities (not tabulated).",
+        "notes": "Ditto marks expanded. Footnote: the original Occident was published by Rev. Isaac Leeser for twenty-five years, and for one year by Mayer Sulzberger, in Philadelphia. The separate Young Men’s Hebrew Associations table contains all 25 locations on this page.",
         "csv_url": "/assets/reviews/statistics-1880/appendix-d-newspapers.csv",
         "rows": [
           [
@@ -17435,7 +20263,449 @@
             "Chicago"
           ]
         ],
-        "page_label": "printed p."
+        "page_label": "printed p.",
+        "scan_links": [
+          {
+            "printed_page": 59,
+            "pdf_page": 64,
+            "url": "/images/statistics-1880/p059.png",
+            "thumb": "/images/statistics-1880/p059-thumb.jpg",
+            "label": "Printed p. 59 · PDF p. 64"
+          }
+        ]
+      }
+    ],
+    "page_images": [
+      {
+        "printed_page": 1,
+        "pdf_page": 6,
+        "url": "/images/statistics-1880/p001.png",
+        "thumb": "/images/statistics-1880/p001-thumb.jpg",
+        "label": "Printed p. 1 · PDF p. 6"
+      },
+      {
+        "printed_page": 2,
+        "pdf_page": 7,
+        "url": "/images/statistics-1880/p002.png",
+        "thumb": "/images/statistics-1880/p002-thumb.jpg",
+        "label": "Printed p. 2 · PDF p. 7"
+      },
+      {
+        "printed_page": 3,
+        "pdf_page": 8,
+        "url": "/images/statistics-1880/p003.png",
+        "thumb": "/images/statistics-1880/p003-thumb.jpg",
+        "label": "Printed p. 3 · PDF p. 8"
+      },
+      {
+        "printed_page": 4,
+        "pdf_page": 9,
+        "url": "/images/statistics-1880/p004.png",
+        "thumb": "/images/statistics-1880/p004-thumb.jpg",
+        "label": "Printed p. 4 · PDF p. 9"
+      },
+      {
+        "printed_page": 5,
+        "pdf_page": 10,
+        "url": "/images/statistics-1880/p005.png",
+        "thumb": "/images/statistics-1880/p005-thumb.jpg",
+        "label": "Printed p. 5 · PDF p. 10"
+      },
+      {
+        "printed_page": 6,
+        "pdf_page": 11,
+        "url": "/images/statistics-1880/p006.png",
+        "thumb": "/images/statistics-1880/p006-thumb.jpg",
+        "label": "Printed p. 6 · PDF p. 11"
+      },
+      {
+        "printed_page": 7,
+        "pdf_page": 12,
+        "url": "/images/statistics-1880/p007.png",
+        "thumb": "/images/statistics-1880/p007-thumb.jpg",
+        "label": "Printed p. 7 · PDF p. 12"
+      },
+      {
+        "printed_page": 8,
+        "pdf_page": 13,
+        "url": "/images/statistics-1880/p008.png",
+        "thumb": "/images/statistics-1880/p008-thumb.jpg",
+        "label": "Printed p. 8 · PDF p. 13"
+      },
+      {
+        "printed_page": 9,
+        "pdf_page": 14,
+        "url": "/images/statistics-1880/p009.png",
+        "thumb": "/images/statistics-1880/p009-thumb.jpg",
+        "label": "Printed p. 9 · PDF p. 14"
+      },
+      {
+        "printed_page": 10,
+        "pdf_page": 15,
+        "url": "/images/statistics-1880/p010.png",
+        "thumb": "/images/statistics-1880/p010-thumb.jpg",
+        "label": "Printed p. 10 · PDF p. 15"
+      },
+      {
+        "printed_page": 11,
+        "pdf_page": 16,
+        "url": "/images/statistics-1880/p011.png",
+        "thumb": "/images/statistics-1880/p011-thumb.jpg",
+        "label": "Printed p. 11 · PDF p. 16"
+      },
+      {
+        "printed_page": 12,
+        "pdf_page": 17,
+        "url": "/images/statistics-1880/p012.png",
+        "thumb": "/images/statistics-1880/p012-thumb.jpg",
+        "label": "Printed p. 12 · PDF p. 17"
+      },
+      {
+        "printed_page": 13,
+        "pdf_page": 18,
+        "url": "/images/statistics-1880/p013.png",
+        "thumb": "/images/statistics-1880/p013-thumb.jpg",
+        "label": "Printed p. 13 · PDF p. 18"
+      },
+      {
+        "printed_page": 14,
+        "pdf_page": 19,
+        "url": "/images/statistics-1880/p014.png",
+        "thumb": "/images/statistics-1880/p014-thumb.jpg",
+        "label": "Printed p. 14 · PDF p. 19"
+      },
+      {
+        "printed_page": 15,
+        "pdf_page": 20,
+        "url": "/images/statistics-1880/p015.png",
+        "thumb": "/images/statistics-1880/p015-thumb.jpg",
+        "label": "Printed p. 15 · PDF p. 20"
+      },
+      {
+        "printed_page": 16,
+        "pdf_page": 21,
+        "url": "/images/statistics-1880/p016.png",
+        "thumb": "/images/statistics-1880/p016-thumb.jpg",
+        "label": "Printed p. 16 · PDF p. 21"
+      },
+      {
+        "printed_page": 17,
+        "pdf_page": 22,
+        "url": "/images/statistics-1880/p017.png",
+        "thumb": "/images/statistics-1880/p017-thumb.jpg",
+        "label": "Printed p. 17 · PDF p. 22"
+      },
+      {
+        "printed_page": 18,
+        "pdf_page": 23,
+        "url": "/images/statistics-1880/p018.png",
+        "thumb": "/images/statistics-1880/p018-thumb.jpg",
+        "label": "Printed p. 18 · PDF p. 23"
+      },
+      {
+        "printed_page": 19,
+        "pdf_page": 24,
+        "url": "/images/statistics-1880/p019.png",
+        "thumb": "/images/statistics-1880/p019-thumb.jpg",
+        "label": "Printed p. 19 · PDF p. 24"
+      },
+      {
+        "printed_page": 20,
+        "pdf_page": 25,
+        "url": "/images/statistics-1880/p020.png",
+        "thumb": "/images/statistics-1880/p020-thumb.jpg",
+        "label": "Printed p. 20 · PDF p. 25"
+      },
+      {
+        "printed_page": 21,
+        "pdf_page": 26,
+        "url": "/images/statistics-1880/p021.png",
+        "thumb": "/images/statistics-1880/p021-thumb.jpg",
+        "label": "Printed p. 21 · PDF p. 26"
+      },
+      {
+        "printed_page": 22,
+        "pdf_page": 27,
+        "url": "/images/statistics-1880/p022.png",
+        "thumb": "/images/statistics-1880/p022-thumb.jpg",
+        "label": "Printed p. 22 · PDF p. 27"
+      },
+      {
+        "printed_page": 23,
+        "pdf_page": 28,
+        "url": "/images/statistics-1880/p023.png",
+        "thumb": "/images/statistics-1880/p023-thumb.jpg",
+        "label": "Printed p. 23 · PDF p. 28"
+      },
+      {
+        "printed_page": 24,
+        "pdf_page": 29,
+        "url": "/images/statistics-1880/p024.png",
+        "thumb": "/images/statistics-1880/p024-thumb.jpg",
+        "label": "Printed p. 24 · PDF p. 29"
+      },
+      {
+        "printed_page": 25,
+        "pdf_page": 30,
+        "url": "/images/statistics-1880/p025.png",
+        "thumb": "/images/statistics-1880/p025-thumb.jpg",
+        "label": "Printed p. 25 · PDF p. 30"
+      },
+      {
+        "printed_page": 26,
+        "pdf_page": 31,
+        "url": "/images/statistics-1880/p026.png",
+        "thumb": "/images/statistics-1880/p026-thumb.jpg",
+        "label": "Printed p. 26 · PDF p. 31"
+      },
+      {
+        "printed_page": 27,
+        "pdf_page": 32,
+        "url": "/images/statistics-1880/p027.png",
+        "thumb": "/images/statistics-1880/p027-thumb.jpg",
+        "label": "Printed p. 27 · PDF p. 32"
+      },
+      {
+        "printed_page": 28,
+        "pdf_page": 33,
+        "url": "/images/statistics-1880/p028.png",
+        "thumb": "/images/statistics-1880/p028-thumb.jpg",
+        "label": "Printed p. 28 · PDF p. 33"
+      },
+      {
+        "printed_page": 29,
+        "pdf_page": 34,
+        "url": "/images/statistics-1880/p029.png",
+        "thumb": "/images/statistics-1880/p029-thumb.jpg",
+        "label": "Printed p. 29 · PDF p. 34"
+      },
+      {
+        "printed_page": 30,
+        "pdf_page": 35,
+        "url": "/images/statistics-1880/p030.png",
+        "thumb": "/images/statistics-1880/p030-thumb.jpg",
+        "label": "Printed p. 30 · PDF p. 35"
+      },
+      {
+        "printed_page": 31,
+        "pdf_page": 36,
+        "url": "/images/statistics-1880/p031.png",
+        "thumb": "/images/statistics-1880/p031-thumb.jpg",
+        "label": "Printed p. 31 · PDF p. 36"
+      },
+      {
+        "printed_page": 32,
+        "pdf_page": 37,
+        "url": "/images/statistics-1880/p032.png",
+        "thumb": "/images/statistics-1880/p032-thumb.jpg",
+        "label": "Printed p. 32 · PDF p. 37"
+      },
+      {
+        "printed_page": 33,
+        "pdf_page": 38,
+        "url": "/images/statistics-1880/p033.png",
+        "thumb": "/images/statistics-1880/p033-thumb.jpg",
+        "label": "Printed p. 33 · PDF p. 38"
+      },
+      {
+        "printed_page": 34,
+        "pdf_page": 39,
+        "url": "/images/statistics-1880/p034.png",
+        "thumb": "/images/statistics-1880/p034-thumb.jpg",
+        "label": "Printed p. 34 · PDF p. 39"
+      },
+      {
+        "printed_page": 35,
+        "pdf_page": 40,
+        "url": "/images/statistics-1880/p035.png",
+        "thumb": "/images/statistics-1880/p035-thumb.jpg",
+        "label": "Printed p. 35 · PDF p. 40"
+      },
+      {
+        "printed_page": 36,
+        "pdf_page": 41,
+        "url": "/images/statistics-1880/p036.png",
+        "thumb": "/images/statistics-1880/p036-thumb.jpg",
+        "label": "Printed p. 36 · PDF p. 41"
+      },
+      {
+        "printed_page": 37,
+        "pdf_page": 42,
+        "url": "/images/statistics-1880/p037.png",
+        "thumb": "/images/statistics-1880/p037-thumb.jpg",
+        "label": "Printed p. 37 · PDF p. 42"
+      },
+      {
+        "printed_page": 38,
+        "pdf_page": 43,
+        "url": "/images/statistics-1880/p038.png",
+        "thumb": "/images/statistics-1880/p038-thumb.jpg",
+        "label": "Printed p. 38 · PDF p. 43"
+      },
+      {
+        "printed_page": 39,
+        "pdf_page": 44,
+        "url": "/images/statistics-1880/p039.png",
+        "thumb": "/images/statistics-1880/p039-thumb.jpg",
+        "label": "Printed p. 39 · PDF p. 44"
+      },
+      {
+        "printed_page": 40,
+        "pdf_page": 45,
+        "url": "/images/statistics-1880/p040.png",
+        "thumb": "/images/statistics-1880/p040-thumb.jpg",
+        "label": "Printed p. 40 · PDF p. 45"
+      },
+      {
+        "printed_page": 41,
+        "pdf_page": 46,
+        "url": "/images/statistics-1880/p041.png",
+        "thumb": "/images/statistics-1880/p041-thumb.jpg",
+        "label": "Printed p. 41 · PDF p. 46"
+      },
+      {
+        "printed_page": 42,
+        "pdf_page": 47,
+        "url": "/images/statistics-1880/p042.png",
+        "thumb": "/images/statistics-1880/p042-thumb.jpg",
+        "label": "Printed p. 42 · PDF p. 47"
+      },
+      {
+        "printed_page": 43,
+        "pdf_page": 48,
+        "url": "/images/statistics-1880/p043.png",
+        "thumb": "/images/statistics-1880/p043-thumb.jpg",
+        "label": "Printed p. 43 · PDF p. 48"
+      },
+      {
+        "printed_page": 44,
+        "pdf_page": 49,
+        "url": "/images/statistics-1880/p044.png",
+        "thumb": "/images/statistics-1880/p044-thumb.jpg",
+        "label": "Printed p. 44 · PDF p. 49"
+      },
+      {
+        "printed_page": 45,
+        "pdf_page": 50,
+        "url": "/images/statistics-1880/p045.png",
+        "thumb": "/images/statistics-1880/p045-thumb.jpg",
+        "label": "Printed p. 45 · PDF p. 50"
+      },
+      {
+        "printed_page": 46,
+        "pdf_page": 51,
+        "url": "/images/statistics-1880/p046.png",
+        "thumb": "/images/statistics-1880/p046-thumb.jpg",
+        "label": "Printed p. 46 · PDF p. 51"
+      },
+      {
+        "printed_page": 47,
+        "pdf_page": 52,
+        "url": "/images/statistics-1880/p047.png",
+        "thumb": "/images/statistics-1880/p047-thumb.jpg",
+        "label": "Printed p. 47 · PDF p. 52"
+      },
+      {
+        "printed_page": 48,
+        "pdf_page": 53,
+        "url": "/images/statistics-1880/p048.png",
+        "thumb": "/images/statistics-1880/p048-thumb.jpg",
+        "label": "Printed p. 48 · PDF p. 53"
+      },
+      {
+        "printed_page": 49,
+        "pdf_page": 54,
+        "url": "/images/statistics-1880/p049.png",
+        "thumb": "/images/statistics-1880/p049-thumb.jpg",
+        "label": "Printed p. 49 · PDF p. 54"
+      },
+      {
+        "printed_page": 50,
+        "pdf_page": 55,
+        "url": "/images/statistics-1880/p050.png",
+        "thumb": "/images/statistics-1880/p050-thumb.jpg",
+        "label": "Printed p. 50 · PDF p. 55"
+      },
+      {
+        "printed_page": 51,
+        "pdf_page": 56,
+        "url": "/images/statistics-1880/p051.png",
+        "thumb": "/images/statistics-1880/p051-thumb.jpg",
+        "label": "Printed p. 51 · PDF p. 56"
+      },
+      {
+        "printed_page": 52,
+        "pdf_page": 57,
+        "url": "/images/statistics-1880/p052.png",
+        "thumb": "/images/statistics-1880/p052-thumb.jpg",
+        "label": "Printed p. 52 · PDF p. 57"
+      },
+      {
+        "printed_page": 53,
+        "pdf_page": 58,
+        "url": "/images/statistics-1880/p053.png",
+        "thumb": "/images/statistics-1880/p053-thumb.jpg",
+        "label": "Printed p. 53 · PDF p. 58"
+      },
+      {
+        "printed_page": 54,
+        "pdf_page": 59,
+        "url": "/images/statistics-1880/p054.png",
+        "thumb": "/images/statistics-1880/p054-thumb.jpg",
+        "label": "Printed p. 54 · PDF p. 59"
+      },
+      {
+        "printed_page": 55,
+        "pdf_page": 60,
+        "url": "/images/statistics-1880/p055.png",
+        "thumb": "/images/statistics-1880/p055-thumb.jpg",
+        "label": "Printed p. 55 · PDF p. 60"
+      },
+      {
+        "printed_page": 56,
+        "pdf_page": 61,
+        "url": "/images/statistics-1880/p056.png",
+        "thumb": "/images/statistics-1880/p056-thumb.jpg",
+        "label": "Printed p. 56 · PDF p. 61"
+      },
+      {
+        "printed_page": 57,
+        "pdf_page": 62,
+        "url": "/images/statistics-1880/p057.png",
+        "thumb": "/images/statistics-1880/p057-thumb.jpg",
+        "label": "Printed p. 57 · PDF p. 62"
+      },
+      {
+        "printed_page": 58,
+        "pdf_page": 63,
+        "url": "/images/statistics-1880/p058.png",
+        "thumb": "/images/statistics-1880/p058-thumb.jpg",
+        "label": "Printed p. 58 · PDF p. 63"
+      },
+      {
+        "printed_page": 59,
+        "pdf_page": 64,
+        "url": "/images/statistics-1880/p059.png",
+        "thumb": "/images/statistics-1880/p059-thumb.jpg",
+        "label": "Printed p. 59 · PDF p. 64"
+      }
+    ],
+    "downloads": [
+      {
+        "url": "/assets/reviews/statistics-1880/statistics-1880-harvard.pdf",
+        "label": "Original supplied PDF (71 pages)"
+      },
+      {
+        "url": "/assets/reviews/statistics-1880/all-table-rows.csv",
+        "label": "All statistical tables (CSV)"
+      },
+      {
+        "url": "/assets/reviews/statistics-1880/scan-crosswalk.csv",
+        "label": "Printed-page / PDF-page index (CSV)"
+      },
+      {
+        "url": "/assets/reviews/statistics-1880/correction-log.csv",
+        "label": "Corrections and additions (CSV)"
       }
     ]
   }

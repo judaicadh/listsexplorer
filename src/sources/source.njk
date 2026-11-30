@@ -31,6 +31,18 @@ eleventyComputed:
   <section class="section-tight">
     <h2>Statistical tables</h2>
     <p>{{ dataset.scope }}</p>
+    {% if dataset.downloads.length %}<p>{% for download in dataset.downloads %}<a href="{{ download.url }}" download>{{ download.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+    {% if dataset.page_images.length %}
+    <section id="facsimiles" aria-label="Source page scans">
+      <h3>Source scans</h3>
+      <p>Open a page for the full-resolution scan. Table links below take you directly to the relevant printed pages. Printed page numbers and positions in the supplied PDF are shown separately.</p>
+      <details><summary>Browse all {{ dataset.page_images.length }} printed pages</summary>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1rem;">
+        {% for page in dataset.page_images %}<figure style="width:180px;margin:0;"><a href="{{ page.url }}"><img src="{{ page.thumb }}" alt="{{ page.label }} of {{ source.title }}" loading="lazy" style="width:180px;height:120px;object-fit:contain;"></a><figcaption><a href="{{ page.url }}">{{ page.label }}</a></figcaption></figure>{% endfor %}
+        </div>
+      </details>
+    </section>
+    {% endif %}
     {% if dataset.images and dataset.images.length %}<div class="page-thumbs" style="display:flex;gap:1rem;flex-wrap:wrap;">
       {% for img in dataset.images %}<a href="{{ img }}"><img src="{{ img }}" alt="PDF page {{ loop.index }} of {{ source.title }}" loading="lazy" style="width:150px;height:auto;"></a>{% endfor %}
     </div>{% endif %}
@@ -40,6 +52,7 @@ eleventyComputed:
       <section class="section-tight" id="{{ table.id }}">
         <h3>{{ table.title }}</h3>
         <p>Reference period: {{ table.as_of }} · {{ table.page_label or "PDF p." }} {{ table.page }} · <a href="{{ table.csv_url }}" download>Download table as CSV</a></p>
+        {% if table.scan_links.length %}<p>Check against the scan: {% for page in table.scan_links %}<a href="{{ page.url }}">{{ page.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
         <p>{{ table.notes }}</p>
         <div class="table-box"><table>
           <thead><tr>{% for heading in table.headers %}<th scope="col">{{ heading }}</th>{% endfor %}</tr></thead>

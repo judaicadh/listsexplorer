@@ -21,6 +21,7 @@ eleventyComputed:
       <p class="sub">{% if list.source %}<a href="{{ list.source.url }}"><i>{{ list.source.title }}</i></a>{% if list.citation %}, {{ list.citation }}{% endif %} · {% endif %}{% if list.place %}{{ list.place.name }}, {% endif %}{{ list.dateLabel }}</p>
       {% if list.purpose %}<p>{{ list.purpose }}</p>{% endif %}
       {% if list.notes %}<p class="note">{{ list.notes }}</p>{% endif %}
+      {% if list.source.id == "statistics-jews-united-states-1880" %}<p><a href="{{ list.source.url }}#facsimiles">Browse all 59 source scans</a> · <a href="{{ list.source.url }}">View statistical columns and download tables</a></p>{% endif %}
     </div>
     <dl class="split-side facts">
       {% if list.organizer %}<dt>{% if list.list_type == "offering" %}Offerings made by{% elif list.list_type == "bequest" %}Bequests made by{% else %}Organized by{% endif %}</dt><dd>{{ entityLink(list.organizer) }}</dd>{% endif %}
