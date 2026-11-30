@@ -244,7 +244,7 @@ invercargill,Invercargill,,,,,,,"Place as printed in The Australian Israelite, 1
 brisbane,Brisbane,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 coleraine,Coleraine,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 toowoomba,Toowoomba,,,Australia,-27.55,151.95,https://www.wikidata.org/wiki/Q478302,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
-condamine,Condamine,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
+condamine,Condamine,,,,-26.9333,150.133,https://www.wikidata.org/wiki/Q1124400,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 roma,Roma,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 surat,Surat,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 st-george,St George,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
@@ -252,7 +252,7 @@ allora,Allora,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordin
 stanthorpe,Stanthorpe,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 goondiwindi,Goondiwindi,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 maitland,Maitland,,,,,,,"Place label in The Australian Israelite, 1874. Modern identification, country and coordinates have not been inferred."
-bombala,Bombala,,,,,,,"Place label in The Australian Israelite, 1874. Modern identification, country and coordinates have not been inferred."
+bombala,Bombala,,,,-36.915,149.2344444,https://www.wikidata.org/wiki/Q2253650,"Place label in The Australian Israelite, 1874. Modern identification, country and coordinates have not been inferred."
 dunedin,Dunedin,,,,,,,"Place label in The Australian Israelite, 1874. Modern identification, country and coordinates have not been inferred."
 malmsbury,Malmsbury,,,,,,,"Place label in The Australian Israelite, 1874. Modern identification, country and coordinates have not been inferred."
 jerilderie,Jerilderie,,,,,,,"Place label in The Australian Israelite, 1874. Modern identification, country and coordinates have not been inferred."
@@ -266,7 +266,7 @@ castlemaine,Castlemaine,,,,,,,"Place label in The Australian Israelite, 1874. Mo
 hobarton,Hobarton,,,,,,,"Place label in The Australian Israelite, 1874. Modern identification, country and coordinates have not been inferred."
 hay,Hay,,,,,,,"Place label in The Australian Israelite, 1874. Modern identification, country and coordinates have not been inferred."
 deniliquin,Deniliquin,,,,,,,"Place label in The Australian Israelite, 1874. Modern identification, country and coordinates have not been inferred."
-east-melbourne,East Melbourne,,,,,,,"Place as printed in The Australian Israelite, 1874; modern coordinates or country not inferred."
+east-melbourne,East Melbourne,,,,-37.813,144.985,https://www.wikidata.org/wiki/Q5328965,"Place as printed in The Australian Israelite, 1874; modern coordinates or country not inferred."
 jerusalem,Jerusalem,,,,,,,"Place as printed in The Australian Israelite, 1874; modern coordinates or country not inferred."
 calcutta,Calcutta,,Kolkata,India,22.5726,88.3639,,
 bombay,Bombay,,Mumbai,India,19.0760,72.8777,,
@@ -299,31 +299,31 @@ providence,Providence,,,United States,,,,Place named in Board of Delegates sourc
 new-haven,New Haven,,,United States,41.308333333333,-72.925,https://www.wikidata.org/wiki/Q49145,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
 richmond,Richmond,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
 newark,Newark,,,United States,40.73555555555556,-74.17222222222222,https://www.wikidata.org/wiki/Q25395,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
-hartford,Hartford,,,United States,,,,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
+hartford,Hartford,,,United States,41.763333333333,-72.685,https://www.wikidata.org/wiki/Q33486,Place named in Board of Delegates source. Coordinates and place authority have not been verified.
 nashville,Nashville,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 pittsburgh,Pittsburg,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 paterson,Paterson,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 newburgh,Newburgh,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 memphis,Memphis,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
-portland-oregon,"Portland, Oregon",,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
+portland-oregon,"Portland, Oregon",,,United States,45.515,-122.67916666666666,https://www.wikidata.org/wiki/Q6106,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 fort-wayne,Fort Wayne,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
-brooklyn,Brooklyn,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
-chattanooga,Chattanooga,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
+brooklyn,Brooklyn,,,United States,40.65083333333333,-73.94972222222222,https://www.wikidata.org/wiki/Q18419,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
+chattanooga,Chattanooga,,,United States,35.045555555556,-85.267222222222,https://www.wikidata.org/wiki/Q186702,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 syracuse,Syracuse,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 plattsburg,Plattsburg,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
-natchez,Natchez,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
-lafayette-indiana,"Lafayette, Indiana",,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
+natchez,Natchez,,,United States,31.560277777777777,-91.40333333333334,https://www.wikidata.org/wiki/Q944044,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
+lafayette-indiana,"Lafayette, Indiana",,,United States,40.4172,-86.8786,https://www.wikidata.org/wiki/Q638187,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 donaldsonville,Donaldsonville,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 hoboken,Hoboken,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 braunschweig,Braunschweig,,,Germany,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
-jersey-city,Jersey City,,,United States,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
+jersey-city,Jersey City,,,United States,40.71,-74.06,https://www.wikidata.org/wiki/Q26339,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 bucharest,Bucharest,,,Romania,,,,Place named in supplied bound volume. New place record without inferred coordinates or authority; historical location requires review.
 atlanta,Atlanta,,"Atlanta, Georgia",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 baton-rouge,Baton Rouge,,"Baton Rouge, Louisiana",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 charleston-west-virginia,"Charleston, West Virginia",,"Charleston, Kanawha County, West Virginia",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
-chillicothe-missouri,"Chillicothe, Missouri",,"Chillicothe, Missouri",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
+chillicothe-missouri,"Chillicothe, Missouri",,"Chillicothe, Missouri",United States,39.7931,-93.5519,https://www.wikidata.org/wiki/Q959568,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 dayton-ohio,"Dayton, Ohio",,"Dayton, Ohio",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
-danville-pennsylvania,"Danville, Pennsylvania",,"Danville, Montour County, Pennsylvania",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
+danville-pennsylvania,"Danville, Pennsylvania",,"Danville, Montour County, Pennsylvania",United States,40.9617,-76.6119,https://www.wikidata.org/wiki/Q1135472,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 harrisburg-pennsylvania,"Harrisburg, Pennsylvania",,"Harrisburg, Pennsylvania",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 jackson-mississippi,"Jackson, Mississippi",,"Jackson, Mississippi",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 jacksonville-florida,"Jacksonville, Florida",,"Jacksonville, Florida",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
@@ -333,7 +333,7 @@ los-angeles,Los Angeles,,"Los Angeles, California",United States,,,,Place named 
 madison-wisconsin,"Madison, Wisconsin",,"Madison, Wisconsin",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 montgomery-alabama,"Montgomery, Alabama",,"Montgomery, Alabama",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 new-bedford,New Bedford,,"New Bedford, Massachusetts",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
-plaquemine-louisiana,"Plaquemine, Louisiana",,"Plaquemine, Iberville Parish, Louisiana",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
+plaquemine-louisiana,"Plaquemine, Louisiana",,"Plaquemine, Iberville Parish, Louisiana",United States,30.2842,-91.2406,https://www.wikidata.org/wiki/Q1990254,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 quincy-illinois,"Quincy, Illinois",,"Quincy, Illinois",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 berlin,Berlin,,"Berlin, Germany",Germany,,,,Place named in Board of Delegates papers. New place record without inferred coordinates or authority; historical location requires review.
 madrid,Madrid,,"Madrid, Spain",Spain,,,,Place named in Board of Delegates papers. New place record without inferred coordinates or authority; historical location requires review.
