@@ -25,13 +25,13 @@ test('shared Wikidata IDs resolve people and places without removing their origi
       {id:'wikidata-test-person-conflict', name:'Separate Test', authorities:'https://www.wikidata.org/wiki/' + qid + '|https://www.wikidata.org/wiki/Q1'}
     ]);
     update('places', () => [
-      {id:'wikidata-test-place', name:'Preferred Town', authority:qid},
+      {id:'wikidata-test-place', name:'Preferred Town', authority:qid, lat:'invalid', lon:'1'},
       {id:'wikidata-test-place-alias', name:'Alias Town', authority:'https://www.wikidata.org/wiki/' + qid, lat:'0', lon:'1'},
       {id:'wikidata-test-place-other', name:'Same Coordinates', lat:'0', lon:'1'}
     ]);
     update('entries', rows => ['wikidata-test-person', 'wikidata-test-person-alias'].map((entity_id, index) => ({
       list_id:rows[0].list_id, id:'wikidata-test-entry-' + index,
-      name_as_printed:'Original spelling ' + index, entity_id, place_id:'wikidata-test-place-alias'
+      name_as_printed:'Original spelling ' + index, entity_id, place_id:index?'wikidata-test-place-alias':'wikidata-test-place'
     })));
     const db = build({dataDir:dir});
     assert.deepEqual(db.errors, []);
@@ -49,7 +49,13 @@ test('shared Wikidata IDs resolve people and places without removing their origi
     assert.equal(appearances[1].entity_id, 'wikidata-test-person-alias');
     assert.equal(appearances[1].place, place);
     assert.deepEqual([place.lat, place.lon], [0, 1]);
-    assert.ok(mapData(db).places.some(p => p.id === place.id));
+    const pins = mapData(db).places.filter(p => p.id.startsWith('wikidata-test-place'));
+    const pin = pins.find(p => p.id === place.id);
+    assert.deepEqual(pins.map(p => p.id).sort(), ['wikidata-test-place','wikidata-test-place-other']);
+    assert.deepEqual([pin.lat, pin.lon], [0, 1]);
+    assert.ok(pin.variants.includes('Alias Town'));
+    assert.equal(pin.lists[0].entries, 2);
+    assert.equal(place.mapUrl, '/map/?place=wikidata-test-place');
     const metadata = profileMetadata(db);
     assert.equal(metadata.entities['wikidata-test-person-alias'].url, person.url);
     assert.equal(metadata.places['wikidata-test-place-alias'], place.name);

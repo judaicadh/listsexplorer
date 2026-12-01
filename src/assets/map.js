@@ -16,7 +16,8 @@
     detail.append(node('p',`${plural(count,'entry','entries')} with this place · ${plural(place.lists.length,'connected list')}`));
     const ul=node('ul');
     for(const l of place.lists) {const li=node('li');li.append(link(l.title,l.url));li.append(node('span',`${l.date} · ${data.types[l.type] || l.type}${l.origin?' · List raised here':''}${l.entries?' · '+plural(l.entries,'entry','entries')+' with this place':''}`,'map-record-note'));ul.append(li);}
-    detail.append(ul,link('Explore all records for '+place.name+' →',place.url));
+    if(place.lists.length)detail.append(ul);
+    detail.append(link('Explore all records for '+place.name+' →',place.url));
     if(place.lat===null)detail.append(node('p','This place has no mapped coordinates yet.','muted'));
     results.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.place===selected)));
   }
@@ -28,7 +29,7 @@
   function fit() {if(map&&markers.size)map.fitBounds([...markers.values()].map(m=>m.getLatLng()),{padding:[30,30],maxZoom:7});}
   function render() {
     const term=query.value.trim().toLocaleLowerCase();
-    visible=data.places.map(p=>({...p,lists:p.lists.filter(l=>!type.value||l.type===type.value)})).filter(p=>p.lists.length&&(!country.value||p.country===country.value)&&[p.name,p.modern,...p.variants].join(' ').toLocaleLowerCase().includes(term));
+    visible=data.places.map(p=>({...p,lists:p.lists.filter(l=>!type.value||l.type===type.value)})).filter(p=>(!type.value||p.lists.length)&&(!country.value||p.country===country.value)&&[p.name,p.modern,...p.variants].join(' ').toLocaleLowerCase().includes(term));
     results.replaceChildren();markers.clear();if(layer)layer.clearLayers();
     let mapped=0;
     for(const p of visible) {
@@ -65,6 +66,9 @@
       query.addEventListener('input',render);country.addEventListener('change',render);type.addEventListener('change',render);
       reset.addEventListener('click',()=>{query.value='';country.value='';type.value='';selected='';render();});
       render();
+      const placeId=new URLSearchParams(window.location.search).get('place');
+      const place=visible.find(p=>p.id===placeId);
+      if(place)select(place);
     }catch(error){summary.textContent='Place data could not load.';notice('Please reload the page, or browse the Places page.');const a=link('Browse all places','/places/');results.append(a);}
   }
   start();
