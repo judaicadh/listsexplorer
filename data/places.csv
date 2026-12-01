@@ -32,7 +32,7 @@ shrewsbury,Shrewsbury,,Shrewsbury,United Kingdom,52.7073,-2.7553,https://www.wik
 sheffield,Sheffield,,Sheffield,United Kingdom,53.3811,-1.4701,https://www.wikidata.org/wiki/Q42448,
 sidmouth,Sidmouth,,"Sidmouth, Devon",United Kingdom,50.6780,-3.2390,https://www.wikidata.org/wiki/Q995647,
 stockport,Stockport,,Stockport,United Kingdom,53.4106,-2.1575,https://www.wikidata.org/wiki/Q18655,
-kingston-jamaica,Kingston,Jamaica,"Kingston, Jamaica",Jamaica,17.9714,-76.7920,https://www.wikidata.org/wiki/Q34692,
+kingston-jamaica,Kingston,Jamaica,"Kingston, Jamaica",Jamaica,17.971388888889,-76.793055555556,https://www.wikidata.org/wiki/Q34692,
 st-thomas,St. Thomas,"St. Thomas', W. I.","St. Thomas, U.S. Virgin Islands",U.S. Virgin Islands,18.3419,-64.9307,https://www.wikidata.org/wiki/Q463937,Danish West Indies in 1842.
 curacao,Curaçao,"Curacoa, W. I.",Curaçao,Curaçao,12.1091,-68.9316,https://www.wikidata.org/wiki/Q25279,
 barbados,Barbados,,Barbados,Barbados,13.0975,-59.6167,https://www.wikidata.org/wiki/Q244,
@@ -218,7 +218,7 @@ cooma,Cooma,,Cooma,Australia,-36.2353,149.1250,,New South Wales.
 warwick-qld,Warwick,"Warwick, Q.",Warwick,Australia,-28.2152,152.0346,,Queensland.
 gulgong,Gulgong,,Gulgong,Australia,-32.3620,149.5320,https://www.wikidata.org/wiki/Q2336057,New South Wales.
 menangle,Menangle,,Menangle,Australia,-34.1260,150.7440,https://www.wikidata.org/wiki/Q6746905,New South Wales.
-liverpool-nsw,Liverpool (New South Wales),Liverpool,Liverpool,Australia,-33.9200,150.9230,,New South Wales.
+liverpool-nsw,Liverpool (New South Wales),Liverpool,Liverpool,Australia,-33.92006,150.92344,https://www.wikidata.org/wiki/Q5355602,New South Wales.
 auckland,Auckland,,Auckland,New Zealand,-36.84916666666667,174.76527777777778,https://www.wikidata.org/wiki/Q37100,"Named in the Auckland Hebrew School report, The Australian Israelite, 25 April 1873, p. 2. Coordinates have not been established for this catalogue."
 kadina,Kadina,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 grenfell,Grenfell,,,,-33.90972222222222,148.195,https://www.wikidata.org/wiki/Q5607467,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
