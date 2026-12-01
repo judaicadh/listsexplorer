@@ -20706,6 +20706,10 @@
       {
         "url": "/assets/reviews/statistics-1880/correction-log.csv",
         "label": "Corrections and additions (CSV)"
+      },
+      {
+        "label": "Three-PDF coverage audit (in progress)",
+        "url": "/assets/reviews/uahc-complete/page-coverage-in-progress.csv"
       }
     ]
   },
@@ -20729,6 +20733,14 @@
       {
         "label": "Library book gifts, 1879–80",
         "url": "/assets/reviews/uahc-complete/library-book-gifts.csv"
+      },
+      {
+        "label": "Annual payment transcriptions (12 schedules)",
+        "url": "/assets/reviews/uahc-complete/annual-payments.csv"
+      },
+      {
+        "label": "Annual payment totals and open reconciliation flags",
+        "url": "/assets/reviews/uahc-complete/annual-payment-reconciliation.csv"
       }
     ]
   },
@@ -20748,6 +20760,14 @@
       {
         "label": "New list entries from this audit batch",
         "url": "/assets/reviews/uahc-complete/new-entries.csv"
+      },
+      {
+        "label": "Annual payment transcriptions (12 schedules)",
+        "url": "/assets/reviews/uahc-complete/annual-payments.csv"
+      },
+      {
+        "label": "Annual payment totals and open reconciliation flags",
+        "url": "/assets/reviews/uahc-complete/annual-payment-reconciliation.csv"
       }
     ]
   }

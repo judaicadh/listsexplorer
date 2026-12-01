@@ -1,0 +1,13 @@
+fiscal_year,payment_rows,row_sum,printed_total,difference,status
+1880,60,14953.18,14953.18,0.00,reconciles
+1881,59,44787.41,44931.41,-144.00,printed total and transcribed row sum differ; independent arithmetic review required
+1882,54,19738.21,19738.21,0.00,reconciles
+1883,47,17612.07,17612.07,0.00,reconciles
+1884,44,17238.58,17238.58,0.00,reconciles
+1885,46,38254.34,38254.39,-0.05,printed total and transcribed row sum differ; independent arithmetic review required
+1886,43,18564.78,18564.78,0.00,reconciles
+1887,44,26894.66,26894.66,0.00,reconciles
+1888,45,21609.78,21609.78,0.00,reconciles
+1889,43,23365.96,23365.87,0.09,printed total and transcribed row sum differ; independent arithmetic review required
+1890,42,25467.17,25467.17,0.00,reconciles
+1891,45,19093.43,19093.43,0.00,reconciles
