@@ -6,6 +6,11 @@
   {% if entity.notes %}<p>{{ entity.notes }}</p>{% endif %}
   <p><a href="{{ entity.mergedInto.url }}">View combined profile</a></p>
 </div>
+{% elif entity.sameWikidataAs %}
+<div class="wrap section">
+  <h1>{{ entity.name }}</h1>
+  <p>This record shares a Wikidata ID with <a href="{{ entity.sameWikidataAs.url }}">{{ entity.sameWikidataAs.name }}</a>. View that profile for all linked appearances.</p>
+</div>
 {% else %}
 {# Shared body for person and organization pages. Expects `entity` and `crumb` = [url, label]. #}
 {% from "overlap-card.njk" import overlapCard %}
