@@ -11,7 +11,7 @@ portsea,Portsea,,"Portsea, Portsmouth",United Kingdom,50.7989,-1.0912,https://ww
 mogador,Mogador,Essaouira|Mogadore,Essaouira,Morocco,31.5085,-9.7595,https://www.wikidata.org/wiki/Q216939,Bombarded by the French navy in August 1844.
 san-francisco,San Francisco,S. F.,San Francisco,United States,37.7749,-122.4194,https://www.wikidata.org/wiki/Q62,
 pacific-grove,Pacific Grove,,Pacific Grove,United States,36.619166666667,-121.92111111111,https://www.wikidata.org/wiki/Q117514,
-eastern-europe,Eastern Europe,,,,,,https://www.wikidata.org/wiki/Q27468,"Region, not a single place."
+eastern-europe,Eastern Europe,,,,49,31,https://www.wikidata.org/wiki/Q27468,"Region, not a single place."
 birmingham,Birmingham,,Birmingham,United Kingdom,52.4862,-1.8904,https://www.wikidata.org/wiki/Q2256,
 bristol,Bristol,,Bristol,United Kingdom,51.4545,-2.5879,https://www.wikidata.org/wiki/Q23154,
 cheltenham,Cheltenham,,Cheltenham,United Kingdom,51.8994,-2.0783,https://www.wikidata.org/wiki/Q206988,
@@ -103,7 +103,7 @@ savannah,Savannah,,"Savannah, Georgia",United States,32.0809,-81.0912,https://ww
 new-york,New York,,New York,United States,40.7128,-74.0060,,
 montreal,Montreal,,Montreal,Canada,45.5019,-73.5674,https://www.wikidata.org/wiki/Q340,
 brussa,Brussa,Bursa|Baroucha,Bursa,Turkey,40.19133055555555,29.08053888888889,https://www.wikidata.org/wiki/Q40738,Beneficiary community named in the appeal; the preceding page describes earthquake damage.
-merthyr-tydfil,Merthyr Tydfil,Merthyr Tidvil,Merthyr Tydfil,United Kingdom,,,https://www.wikidata.org/wiki/Q752762,
+merthyr-tydfil,Merthyr Tydfil,Merthyr Tidvil,Merthyr Tydfil,United Kingdom,51.74722222222222,-3.3780555555555556,https://www.wikidata.org/wiki/Q752762,
 wolverhampton,Wolverhampton,,Wolverhampton,United Kingdom,52.58416666666667,-2.125277777777778,https://www.wikidata.org/wiki/Q126269,
 jersey,Jersey,,Jersey,Jersey,,,,
 ashton,Ashton,,Ashton-under-Lyne,United Kingdom,53.4880,-2.0980,https://www.wikidata.org/wiki/Q659803,Printed as “(Ashton)” under Manchester.
@@ -125,8 +125,8 @@ oldham,Oldham,,Oldham,United Kingdom,53.5409,-2.1114,,
 neath,Neath,,Neath,United Kingdom,51.6631,-3.8048,,
 cardiff,Cardiff,,Cardiff,United Kingdom,51.4816,-3.1791,https://www.wikidata.org/wiki/Q10690,
 pontypool,Pontypool,,Pontypool,United Kingdom,51.7016,-3.0441,,
-chambersburg,Chambersburg,,"Chambersburg, Pennsylvania",United States,,,,
-erie,Erie,,"Erie, Pennsylvania",United States,,,,
+chambersburg,Chambersburg,,"Chambersburg, Pennsylvania",United States,39.93472,-77.65611,https://www.wikidata.org/wiki/Q1133562,
+erie,Erie,,"Erie, Pennsylvania",United States,42.129561111111,-80.085213888889,https://www.wikidata.org/wiki/Q234061,
 franklin,"Franklin, Venango",,"Franklin, Pennsylvania",United States,40.3431,-78.8819,https://www.wikidata.org/wiki/Q2053378,
 honesdale,Honesdale,,"Honesdale, Pennsylvania",United States,41.5742,-75.2558,https://www.wikidata.org/wiki/Q1184934,
 huntington,"Huntington, Mont'y",,"Huntington, Pennsylvania",United States,,,,
@@ -139,14 +139,14 @@ pleasantville,"Pleasantville, W. C.",,"Pleasantville, New York",United States,,,
 yonkers,Yonkers,,"Yonkers, New York",United States,40.941388888889,-73.864444444444,https://www.wikidata.org/wiki/Q128114,
 bull-s-ferry,Bull's Ferry,,"Bull's Ferry, New Jersey",United States,,,,
 perth-amboy,Perth Amboy,,"Perth Amboy, New Jersey",United States,40.50861111111111,-74.26777777777778,https://www.wikidata.org/wiki/Q985592,
-frederick-maryland,Frederick,,"Frederick, Maryland",United States,,,,
+frederick-maryland,Frederick,,"Frederick, Maryland",United States,39.42638888888889,-77.42027777777778,https://www.wikidata.org/wiki/Q472675,
 hagerstown,Hagerstown,,"Hagerstown, Maryland",United States,39.642777777778,-77.72,https://www.wikidata.org/wiki/Q755559,
 clear-spring,Clear Spring,,"Clear Spring, Maryland",United States,,,,
 washington-dc,Washington City,,"Washington, D.C.",United States,38.895,-77.036666666667,https://www.wikidata.org/wiki/Q61,
 norfolk,Norfolk,,"Norfolk, Virginia",United States,36.846944444444446,-76.28527777777778,https://www.wikidata.org/wiki/Q49231,
-petersburg,Petersburg,,"Petersburg, Virginia",United States,,,,
+petersburg,Petersburg,,"Petersburg, Virginia",United States,37.21295,-77.400417,https://www.wikidata.org/wiki/Q511964,
 richmond-virginia,Richmond,,"Richmond, Virginia",United States,37.54083333333333,-77.43666666666667,https://www.wikidata.org/wiki/Q43421,
-wheeling,Wheeling,,"Wheeling, Virginia",United States,,,,
+wheeling,Wheeling,,"Wheeling, Virginia",United States,40.070277777778,-80.698611111111,https://www.wikidata.org/wiki/Q838112,
 cheraw,Cheraw,,"Cheraw, South Carolina",United States,,,https://www.wikidata.org/wiki/Q1070214,
 georgetown-sc,Georgetown,,"Georgetown, South Carolina",United States,,,,
 sumterville,Sumterville,,"Sumterville, South Carolina",United States,33.920555555556,-80.344722222222,https://www.wikidata.org/wiki/Q1010203,
@@ -229,7 +229,7 @@ stawell,Stawell,,,,,,,"Place as printed in The Australian Israelite, 1873. Coord
 rutherglen,Rutherglen,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 west-maitland,West Maitland,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 albury,Albury,,,,-36.07333333333334,146.9144444,https://www.wikidata.org/wiki/Q331764,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
-heywood,Heywood,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
+heywood,Heywood,,,,-38.1333,141.617,https://www.wikidata.org/wiki/Q5749836,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 dalby,Dalby,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 casterton,Casterton,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 tamworth,Tamworth,,,,-31.090555555555554,150.9316667,https://www.wikidata.org/wiki/Q1434796,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
@@ -516,7 +516,7 @@ rochester-indiana,"Rochester, Indiana",,"Rochester, Indiana",United States,,,,Pl
 pomeroy-ohio,"Pomeroy, Ohio",,"Pomeroy, Ohio",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 fincastle-virginia,"Fincastle, Virginia",,"Fincastle, Virginia",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 aberdeen-mississippi,"Aberdeen, Mississippi",,"Aberdeen, Mississippi",United States,33.824444444444,-88.549722222222,https://www.wikidata.org/wiki/Q1065452,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
-wheeling-west-virginia,"Wheeling, West Virginia",,"Wheeling, West Virginia",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
+wheeling-west-virginia,"Wheeling, West Virginia",,"Wheeling, West Virginia",United States,40.070277777778,-80.698611111111,https://www.wikidata.org/wiki/Q838112,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 galveston-and-houston-texas,"Galveston and Houston, Texas",,"Galveston and Houston, Texas",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 shelbyville-indiana,"Shelbyville, Indiana",,"Shelbyville, Indiana",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 pana-illinois,"Pana, Illinois",,"Pana, Illinois",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
