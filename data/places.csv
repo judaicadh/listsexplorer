@@ -1,7 +1,7 @@
 id,name,variants,modern_name,country,lat,lon,authority,notes
 london,London,,London,United Kingdom,51.507222222222,-0.1275,https://www.wikidata.org/wiki/Q84,
 frankfurt,Frankfurt am Main,Frankfort,Frankfurt am Main,Germany,50.11055555555556,8.682222222222222,https://www.wikidata.org/wiki/Q1794,
-vienna,Vienna,Wien,Vienna,Austria,48.2082,16.3738,,
+vienna,Vienna,Wien,Vienna,Austria,48.208333333333336,16.3725,https://www.wikidata.org/wiki/Q1741,
 naples,Naples,Napoli,Naples,Italy,40.83583333333333,14.248611111111112,https://www.wikidata.org/wiki/Q2634,
 paris,Paris,,Paris,France,48.8566,2.3522,https://www.wikidata.org/wiki/Q90,
 manchester,Manchester,,Manchester,United Kingdom,53.4808,-2.2426,https://www.wikidata.org/wiki/Q18125,
@@ -10,7 +10,7 @@ glasgow,Glasgow,,Glasgow,United Kingdom,55.8642,-4.2518,https://www.wikidata.org
 portsea,Portsea,,"Portsea, Portsmouth",United Kingdom,50.7989,-1.0912,https://www.wikidata.org/wiki/Q28599921,
 mogador,Mogador,Essaouira|Mogadore,Essaouira,Morocco,31.5085,-9.7595,https://www.wikidata.org/wiki/Q216939,Bombarded by the French navy in August 1844.
 san-francisco,San Francisco,S. F.,San Francisco,United States,37.7749,-122.4194,https://www.wikidata.org/wiki/Q62,
-pacific-grove,Pacific Grove,,Pacific Grove,United States,36.6177,-121.9166,,
+pacific-grove,Pacific Grove,,Pacific Grove,United States,36.619166666667,-121.92111111111,https://www.wikidata.org/wiki/Q117514,
 eastern-europe,Eastern Europe,,,,,,https://www.wikidata.org/wiki/Q27468,"Region, not a single place."
 birmingham,Birmingham,,Birmingham,United Kingdom,52.4862,-1.8904,https://www.wikidata.org/wiki/Q2256,
 bristol,Bristol,,Bristol,United Kingdom,51.4545,-2.5879,https://www.wikidata.org/wiki/Q23154,
@@ -55,13 +55,13 @@ lincoln,Lincoln,,Lincoln,United Kingdom,53.2307,-0.5406,https://www.wikidata.org
 marshfield,Marshfield,,,,,,,Not yet identified.
 molesworth,Molesworth,,,,,,,Not yet identified.
 great-malvern,Great Malvern,,Great Malvern,United Kingdom,52.1113,-2.3254,,
-norwich,Norwich,,Norwich,United Kingdom,52.6309,1.2974,,
-oswestry,Oswestry,,Oswestry,United Kingdom,52.8597,-3.0547,,
-penzance,Penzance,,Penzance,United Kingdom,50.1188,-5.5376,,
+norwich,Norwich,,Norwich,United Kingdom,52.62861111111111,1.2927777777777778,https://www.wikidata.org/wiki/Q130191,
+oswestry,Oswestry,,Oswestry,United Kingdom,52.86,-3.05,https://www.wikidata.org/wiki/Q24663412,
+penzance,Penzance,,Penzance,United Kingdom,50.1188,-5.5376,https://www.wikidata.org/wiki/Q208209,
 pontefract,Pontefract,,Pontefract,United Kingdom,53.6912,-1.3127,https://www.wikidata.org/wiki/Q1009235,
 ramsgate,Ramsgate,,Ramsgate,United Kingdom,51.3359,1.4166,,
-reading,Reading,,Reading,United Kingdom,51.4543,-0.9781,,
-rugby,Rugby,,Rugby,United Kingdom,52.3709,-1.2650,,
+reading,Reading,,Reading,United Kingdom,51.4543,-0.9781,https://www.wikidata.org/wiki/Q161491,
+rugby,Rugby,,Rugby,United Kingdom,52.3709,-1.2650,https://www.wikidata.org/wiki/Q623765,
 salisbury,Salisbury,,Salisbury,United Kingdom,51.0688,-1.7945,https://www.wikidata.org/wiki/Q160642,
 sheerness,Sheerness,,Sheerness,United Kingdom,51.4410,0.7600,,
 skipton,Skipton,,Skipton,United Kingdom,53.9620,-2.0170,,
@@ -70,12 +70,12 @@ swansea,Swansea,,Swansea,United Kingdom,51.6214,-3.9436,,
 torquay,Torquay,,Torquay,United Kingdom,50.4619,-3.5253,https://www.wikidata.org/wiki/Q209055,
 truro,Truro,,Truro,United Kingdom,50.2632,-5.0510,,
 weldon,Weldon,,,,,,,Not yet identified.
-abergavenny,Abergavenny,,Abergavenny,United Kingdom,51.8241,-3.0172,,
+abergavenny,Abergavenny,,Abergavenny,United Kingdom,51.8241,-3.0172,https://www.wikidata.org/wiki/Q609161,
 ambleside,Ambleside,,Ambleside,United Kingdom,54.4287,-2.9613,,
-bangor,Bangor,,"Bangor, Gwynedd",United Kingdom,53.2274,-4.1293,,
+bangor,Bangor,,"Bangor, Gwynedd",United Kingdom,53.228,-4.128,https://www.wikidata.org/wiki/Q234178,
 bath,Bath,,Bath,United Kingdom,51.3758,-2.3599,,
 gibraltar,Gibraltar,,Gibraltar,Gibraltar,36.1408,-5.3536,,
-port-royal,Port Royal,,"Port Royal, Jamaica",Jamaica,17.9375,-76.8410,,
+port-royal,Port Royal,,"Port Royal, Jamaica",Jamaica,17.9375,-76.8410,https://www.wikidata.org/wiki/Q685357,
 spanish-town,Spanish Town,,"Spanish Town, Jamaica",Jamaica,17.9911,-76.9574,,
 port-maria,Port Maria,,"Port Maria, Jamaica",Jamaica,18.3696,-76.8902,,
 st-anns-bay,St. Ann's Bay,,"St. Ann's Bay, Jamaica",Jamaica,18.4359,-77.2016,,
@@ -91,7 +91,7 @@ cape-of-good-hope,Cape of Good Hope,C. of Good Hope,Cape Town region,South Afric
 muzaffarpur,Muzafapore,Muzaffarpur,Muzaffarpur,India,26.1209,85.3647,,
 cussatollah,Cussatollah,,,India,,,,"Probably Cossitollah, a district of Calcutta."
 canton,Canton,,Guangzhou,China,23.1291,113.2644,https://www.wikidata.org/wiki/Q16572,
-tunis,Tunis,,Tunis,Tunisia,36.8065,10.1815,,
+tunis,Tunis,,Tunis,Tunisia,36.800833333333,10.18,https://www.wikidata.org/wiki/Q3572,
 holland,Holland,,Netherlands,Netherlands,52.316666666667,5.55,https://www.wikidata.org/wiki/Q55,Country as printed; the entry names Arnheim.
 mercersburg,Mercersburgh,Mercersburg,"Mercersburg, Pennsylvania",United States,39.8279,-77.9030,,
 baltimore,Baltimore,,Baltimore,United States,39.2904,-76.6122,https://www.wikidata.org/wiki/Q5092,
@@ -149,7 +149,7 @@ richmond-virginia,Richmond,,"Richmond, Virginia",United States,37.54083333333333
 wheeling,Wheeling,,"Wheeling, Virginia",United States,,,,
 cheraw,Cheraw,,"Cheraw, South Carolina",United States,,,https://www.wikidata.org/wiki/Q1070214,
 georgetown-sc,Georgetown,,"Georgetown, South Carolina",United States,,,,
-sumterville,Sumterville,,"Sumterville, South Carolina",United States,,,,
+sumterville,Sumterville,,"Sumterville, South Carolina",United States,33.920555555556,-80.344722222222,https://www.wikidata.org/wiki/Q1010203,
 columbus-georgia,Columbus,,"Columbus, Georgia",United States,,,,
 mobile,Mobile,,"Mobile, Alabama",United States,,,https://www.wikidata.org/wiki/Q79875,
 dadeville,Dadeville,,"Dadeville, Alabama",United States,,,,
@@ -228,7 +228,7 @@ hobart-town,Hobart Town,,,,,,,"Place as printed in The Australian Israelite, 187
 stawell,Stawell,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 rutherglen,Rutherglen,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 west-maitland,West Maitland,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
-albury,Albury,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
+albury,Albury,,,,-36.07333333333334,146.9144444,https://www.wikidata.org/wiki/Q331764,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 heywood,Heywood,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 dalby,Dalby,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
 casterton,Casterton,,,,,,,"Place as printed in The Australian Israelite, 1873. Coordinates and any ambiguous modern identification have not been inferred."
@@ -283,7 +283,7 @@ atlantic-city-new-jersey,Atlantic City,,"Atlantic City, New Jersey",United State
 chicago,Chicago,,"Chicago, Illinois",United States,41.88194444444444,-87.62777777777778,https://www.wikidata.org/wiki/Q1297,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 cleveland-ohio,Cleveland,,"Cleveland, Ohio",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 galveston-texas,Galveston,,"Galveston, Texas",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
-albany-new-york,Albany,,"Albany, New York",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
+albany-new-york,Albany,,"Albany, New York",United States,42.65,-73.766666666667,https://www.wikidata.org/wiki/Q24861,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 hot-springs-arkansas,Hot Springs,,"Hot Springs, Arkansas",United States,,,,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 detroit-michigan,Detroit,,"Detroit, Michigan",United States,42.331666666667,-83.0475,https://www.wikidata.org/wiki/Q12439,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
 wilmington-north-carolina,Wilmington,,"Wilmington, North Carolina",United States,34.223333333333,-77.912222222222,https://www.wikidata.org/wiki/Q659400,Place named in the 1913 JPS anniversary volume. Coordinates not supplied. Distinct historical places are not collapsed into identically named locations.
@@ -335,7 +335,7 @@ montgomery-alabama,"Montgomery, Alabama",,"Montgomery, Alabama",United States,,,
 new-bedford,New Bedford,,"New Bedford, Massachusetts",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 plaquemine-louisiana,"Plaquemine, Louisiana",,"Plaquemine, Iberville Parish, Louisiana",United States,30.2842,-91.2406,https://www.wikidata.org/wiki/Q1990254,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
 quincy-illinois,"Quincy, Illinois",,"Quincy, Illinois",United States,,,,Place named in Board of Delegates survey returns (Box 3). New place record without inferred coordinates or authority; historical location requires review.
-berlin,Berlin,,"Berlin, Germany",Germany,,,,Place named in Board of Delegates papers. New place record without inferred coordinates or authority; historical location requires review.
+berlin,Berlin,,"Berlin, Germany",Germany,52.516666666667,13.383333333333,https://www.wikidata.org/wiki/Q64,Place named in Board of Delegates papers. New place record without inferred coordinates or authority; historical location requires review.
 madrid,Madrid,,"Madrid, Spain",Spain,,,,Place named in Board of Delegates papers. New place record without inferred coordinates or authority; historical location requires review.
 pine-bluff-arkansas,"Pine Bluff, Arkansas",,"Pine Bluff, Arkansas",United States,,,,Place named in Board of Delegates papers. New place record without inferred coordinates or authority; historical location requires review.
 martins-ferry-ohio,"Martin's Ferry, Ohio",,"Martins Ferry, Ohio",United States,,,,Place named in Board of Delegates papers. New place record without inferred coordinates or authority; historical location requires review.
@@ -365,7 +365,7 @@ newburg-new-york,"Newburg, New York",,"Newburg, New York",United States,,,,Place
 poughkeepsie-new-york,"Poughkeepsie, New York",,"Poughkeepsie, New York",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 oswego-new-york,"Oswego, New York",,"Oswego, New York",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 new-brunswick-new-jersey,"New Brunswick, New Jersey",,"New Brunswick, New Jersey",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
-altoona-pennsylvania,"Altoona, Pennsylvania",,"Altoona, Pennsylvania",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
+altoona-pennsylvania,"Altoona, Pennsylvania",,"Altoona, Pennsylvania",United States,40.5107,-78.3997,https://www.wikidata.org/wiki/Q444210,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 williamsport-pennsylvania,"Williamsport, Pennsylvania",,"Williamsport, Pennsylvania",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 easton-pennsylvania,"Easton, Pennsylvania",,"Easton, Pennsylvania",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 lock-haven-pennsylvania,"Lock Haven, Pennsylvania",,"Lock Haven, Pennsylvania",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
@@ -386,10 +386,10 @@ goldsboro-north-carolina,"Goldsboro, North Carolina",,"Goldsboro, North Carolina
 newbern-north-carolina,"Newbern, North Carolina",,"Newbern, North Carolina",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 columbia-south-carolina,"Columbia, South Carolina",,"Columbia, South Carolina",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 camden-south-carolina,"Camden, South Carolina",,"Camden, South Carolina",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
-albany-georgia,"Albany, Georgia",,"Albany, Georgia",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
+albany-georgia,"Albany, Georgia",,"Albany, Georgia",United States,31.582222222222,-84.165555555556,https://www.wikidata.org/wiki/Q285599,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 bainbridge-georgia,"Bainbridge, Georgia",,"Bainbridge, Georgia",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 macon-georgia,"Macon, Georgia",,"Macon, Georgia",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
-athens-georgia,"Athens, Georgia",,"Athens, Georgia",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
+athens-georgia,"Athens, Georgia",,"Athens, Georgia",United States,33.955277777778,-83.383055555556,https://www.wikidata.org/wiki/Q203263,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 selma-alabama,"Selma, Alabama",,"Selma, Alabama",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 huntsville-alabama,"Huntsville, Alabama",,"Huntsville, Alabama",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 uniontown-alabama,"Uniontown, Alabama",,"Uniontown, Alabama",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
@@ -417,7 +417,7 @@ brenham-texas,"Brenham, Texas",,"Brenham, Texas",United States,,,,Place named in
 waco-texas,"Waco, Texas",,"Waco, Texas",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 palestine-texas,"Palestine, Texas",,"Palestine, Texas",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 toledo-ohio,"Toledo, Ohio",,"Toledo, Ohio",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
-akron-ohio,"Akron, Ohio",,"Akron, Ohio",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
+akron-ohio,"Akron, Ohio",,"Akron, Ohio",United States,41.073055555556,-81.517777777778,https://www.wikidata.org/wiki/Q163132,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 piqua-ohio,"Piqua, Ohio",,"Piqua, Ohio",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 columbus-ohio,"Columbus, Ohio",,"Columbus, Ohio",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 hamilton-ohio,"Hamilton, Ohio",,"Hamilton, Ohio",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
@@ -425,7 +425,7 @@ portsmouth-ohio,"Portsmouth, Ohio",,"Portsmouth, Ohio",United States,,,,Place na
 zanesville-ohio,"Zanesville, Ohio",,"Zanesville, Ohio",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 youngstown-ohio,"Youngstown, Ohio",,"Youngstown, Ohio",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 sandusky-ohio,"Sandusky, Ohio",,"Sandusky, Ohio",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
-alliance-ohio,"Alliance, Ohio",,"Alliance, Ohio",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
+alliance-ohio,"Alliance, Ohio",,"Alliance, Ohio",United States,40.91333,-81.10806,https://www.wikidata.org/wiki/Q985230,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 springfield-ohio,"Springfield, Ohio",,"Springfield, Ohio",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 evansville-indiana,"Evansville, Indiana",,"Evansville, Indiana",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 vincennes-indiana,"Vincennes, Indiana",,"Vincennes, Indiana",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
@@ -456,7 +456,7 @@ kalamazoo-michigan,"Kalamazoo, Michigan",,"Kalamazoo, Michigan",United States,,,
 bay-city-michigan,"Bay City, Michigan",,"Bay City, Michigan",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 grand-rapids-michigan,"Grand Rapids, Michigan",,"Grand Rapids, Michigan",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 jackson-michigan,"Jackson, Michigan",,"Jackson, Michigan",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
-alpena-michigan,"Alpena, Michigan",,"Alpena, Michigan",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
+alpena-michigan,"Alpena, Michigan",,"Alpena, Michigan",United States,45.061666666667,-83.432777777778,https://www.wikidata.org/wiki/Q1012455,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 milwaukee-wisconsin,"Milwaukee, Wisconsin",,"Milwaukee, Wisconsin",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 lacrosse-wisconsin,"Lacrosse, Wisconsin",,"Lacrosse, Wisconsin",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 st-paul-minnesota,"St. Paul, Minnesota",,"St. Paul, Minnesota",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
@@ -475,7 +475,7 @@ grassvalley-california,"Grassvalley, California",,"Grassvalley, California",Unit
 anaheim-california,"Anaheim, California",,"Anaheim, California",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 sutter-creek-california,"Sutter Creek, California",,"Sutter Creek, California",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 petaluma-california,"Petaluma, California",,"Petaluma, California",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
-albany-oregon,"Albany, Oregon",,"Albany, Oregon",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
+albany-oregon,"Albany, Oregon",,"Albany, Oregon",United States,44.630277777778,-123.09611111111,https://www.wikidata.org/wiki/Q516817,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 omaha-nebraska,"Omaha, Nebraska",,"Omaha, Nebraska",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 salt-lake-city-utah,"Salt Lake City, Utah",,"Salt Lake City, Utah",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
 eureka-nevada,"Eureka, Nevada",,"Eureka, Nevada",United States,,,,Place named in Statistics of the Jews of the United States (1880). New place record without inferred coordinates or authority.
@@ -515,7 +515,7 @@ shelbyville-illinois,"Shelbyville, Illinois",,"Shelbyville, Illinois",United Sta
 rochester-indiana,"Rochester, Indiana",,"Rochester, Indiana",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 pomeroy-ohio,"Pomeroy, Ohio",,"Pomeroy, Ohio",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 fincastle-virginia,"Fincastle, Virginia",,"Fincastle, Virginia",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
-aberdeen-mississippi,"Aberdeen, Mississippi",,"Aberdeen, Mississippi",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
+aberdeen-mississippi,"Aberdeen, Mississippi",,"Aberdeen, Mississippi",United States,33.824444444444,-88.549722222222,https://www.wikidata.org/wiki/Q1065452,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 wheeling-west-virginia,"Wheeling, West Virginia",,"Wheeling, West Virginia",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 galveston-and-houston-texas,"Galveston and Houston, Texas",,"Galveston and Houston, Texas",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 shelbyville-indiana,"Shelbyville, Indiana",,"Shelbyville, Indiana",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
@@ -528,7 +528,7 @@ galesburg-illinois,"Galesburg, Illinois",,"Galesburg, Illinois",United States,,,
 clinton-illinois,"Clinton, Illinois",,"Clinton, Illinois",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 yankton-dakota-territory,"Yankton, Dakota Territory",,"Yankton, Dakota Territory",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 st-johns-michigan,"St. Johns, Michigan",,"St. Johns, Michigan",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
-abbeville-louisiana,"Abbeville, Louisiana",,"Abbeville, Louisiana",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
+abbeville-louisiana,"Abbeville, Louisiana",,"Abbeville, Louisiana",United States,29.9725,-92.129166666667,https://www.wikidata.org/wiki/Q306328,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 middleport-ohio,"Middleport, Ohio",,"Middleport, Ohio",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 plymouth-ohio,"Plymouth, Ohio",,"Plymouth, Ohio",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 summitt-mississippi,"Summitt, Mississippi",,"Summitt, Mississippi",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
@@ -737,10 +737,10 @@ peirce-city-missouri,"Peirce City, Missouri",,"Peirce City, Missouri",United Sta
 north-topeka-kansas,"North Topeka, Kansas",,"North Topeka, Kansas",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 amsterdam-new-york,"Amsterdam, New York",,"Amsterdam, New York",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 mcgregor-iowa,"McGregor, Iowa",,"McGregor, Iowa",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
-alexandria-virginia,"Alexandria, Virginia",,"Alexandria, Virginia",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
+alexandria-virginia,"Alexandria, Virginia",,"Alexandria, Virginia",United States,38.804722222222,-77.047222222222,https://www.wikidata.org/wiki/Q88,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 austin-texas,"Austin, Texas",,"Austin, Texas",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 rockdale-texas,"Rockdale, Texas",,"Rockdale, Texas",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
-allegheny-pennsylvania,"Allegheny, Pennsylvania",,"Allegheny, Pennsylvania",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
+allegheny-pennsylvania,"Allegheny, Pennsylvania",,"Allegheny, Pennsylvania",United States,40.45,-80.02,https://www.wikidata.org/wiki/Q1752800,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 paterson-new-jersey,"Paterson, New Jersey",,"Paterson, New Jersey",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 hoboken-new-jersey,"Hoboken, New Jersey",,"Hoboken, New Jersey",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
 thomasville-georgia,"Thomasville, Georgia",,"Thomasville, Georgia",United States,,,,Place named in the Proceedings of the Union of American Hebrew Congregations. New place record without inferred coordinates or authority.
