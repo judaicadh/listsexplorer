@@ -20708,5 +20708,47 @@
         "label": "Corrections and additions (CSV)"
       }
     ]
+  },
+  "uahc-proceedings-vol2": {
+    "images": [],
+    "tables": [],
+    "scope": "Completeness audit in progress. This download records every supplied PDF page and distinguishes existing citations, newly transcribed lists and pages still pending. A cited page is not necessarily fully transcribed.",
+    "downloads": [
+      {
+        "label": "Page-by-page coverage audit (in progress)",
+        "url": "/assets/reviews/uahc-complete/page-coverage-in-progress.csv"
+      },
+      {
+        "label": "Congregational dues transcriptions (12 annual schedules)",
+        "url": "/assets/reviews/uahc-complete/dues-transcription.csv"
+      },
+      {
+        "label": "New list entries from this audit batch",
+        "url": "/assets/reviews/uahc-complete/new-entries.csv"
+      },
+      {
+        "label": "Library book gifts, 1879–80",
+        "url": "/assets/reviews/uahc-complete/library-book-gifts.csv"
+      }
+    ]
+  },
+  "uahc-proceedings-vol3": {
+    "images": [],
+    "tables": [],
+    "scope": "Completeness audit in progress. This download records every supplied PDF page and distinguishes existing citations, newly transcribed lists and pages still pending. A cited page is not necessarily fully transcribed.",
+    "downloads": [
+      {
+        "label": "Page-by-page coverage audit (in progress)",
+        "url": "/assets/reviews/uahc-complete/page-coverage-in-progress.csv"
+      },
+      {
+        "label": "Congregational dues transcriptions (12 annual schedules)",
+        "url": "/assets/reviews/uahc-complete/dues-transcription.csv"
+      },
+      {
+        "label": "New list entries from this audit batch",
+        "url": "/assets/reviews/uahc-complete/new-entries.csv"
+      }
+    ]
   }
 }
